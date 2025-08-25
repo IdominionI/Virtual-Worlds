@@ -1,0 +1,1019 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{21c65445-674b-4cdf-896b-a81f325092ff}</ProjectGuid>
+    <RootNamespace>VE</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Virtual_Worlds</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)include;P:\Programming\Vulcan\Include\;$(ProjectDir)thirdparty;$(ProjectDir)thirdparty\glfw\include;$(ProjectDir)thirdparty\glm-1.0.1;$(ProjectDir)thirdparty\imgui\imgui;$(ProjectDir)thirdparty\optick-1.4.0\src;$(ProjectDir)thirdparty\stb_image\include;$(ProjectDir)thirdparty\tiny_obj_loader\include;$(ProjectDir)thirdparty\tinyply\include;$(ProjectDir)thirdparty\tinyxml\include;$(ProjectDir)thirdparty\ImGuiFileDialog;$(IncludePath)</IncludePath>
+    <OutDir>$(SolutionDir)Bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Bin\Intermediate\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(IncludePath)</IncludePath>
+    <OutDir>$(SolutionDir)Bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Bin\Intermediate\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <UndefinePreprocessorDefinitions>%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)thirdparty;$(ProjectDir)thirdparty\glew\include;$(ProjectDir)thirdparty\glfw\include;$(ProjectDir)thirdparty\glm-1.0.1;$(ProjectDir)thirdparty\ImGUI\imgui_docking;$(ProjectDir)thirdparty\stb_image\include;$(ProjectDir)thirdparty\tiny_obj_loader\include;$(ProjectDir)thirdparty\tinyply\include;$(ProjectDir)thirdparty\tinyxml\include;$(ProjectDir)thirdparty\ImGuiFileDialog;$(ProjectDir)thirdparty\utf8\include;$(ProjectDir)thirdparty\glad\include;$(ProjectDir)thirdparty\spdlog\include;$(IncludePath)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(ProjectDir)libs\Debug\glfw3.lib;$(ProjectDir)libs\Debug\glew32d.lib;$(ProjectDir)libs\Debug\spdlogd.lib;$(ProjectDir)libs\Debug\assimp-vc142-mtd.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <UndefinePreprocessorDefinitions>%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)thirdparty;$(ProjectDir)thirdparty\glew\include;$(ProjectDir)thirdparty\glfw\include;$(ProjectDir)thirdparty\glm-1.0.1;$(projectDir)thirdparty\ImGUI\imgui_docking;$(projectDir)thirdparty\ImGUI\imgui_docking\backends;$(ProjectDir)thirdparty\stb_image\include;$(ProjectDir)thirdparty\tiny_obj_loader\include;$(ProjectDir)thirdparty\tinyply\include;$(ProjectDir)thirdparty\tinyxml\include;$(ProjectDir)thirdparty\ImGuiFileDialog;$(ProjectDir)thirdparty\utf8\include;$(ProjectDir)thirdparty\glad\include;$(ProjectDir)thirdparty\spdlog\include;$(IncludePath)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessToFile>false</PreprocessToFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(ProjectDir)libs\Release\glfw3.lib;$(ProjectDir)libs\Release\glew32.lib;$(ProjectDir)libs\Release\spdlog.lib;$(ProjectDir)libs\Release\assimp-vc142-mtd.lib;$(ProjectDir)libs\Release\imgui_gradient.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="FrameWork\AFW\Animation\afw_animation.h" />
+    <ClInclude Include="FrameWork\AFW\Application\afw_app_manager.h" />
+    <ClInclude Include="FrameWork\AFW\Application\afw_global.h" />
+    <ClInclude Include="FrameWork\AFW\Common\afw_definitions.h" />
+    <ClInclude Include="FrameWork\AFW\Events\afw_glfw_cursor_event.h" />
+    <ClInclude Include="FrameWork\AFW\Events\afw_glfw_mouse_event.h" />
+    <ClInclude Include="FrameWork\AFW\Events\afw_glfw_key_event.h" />
+    <ClInclude Include="FrameWork\AFW\Events\afw_glfw_window_event.h" />
+    <ClInclude Include="FrameWork\AFW\Events\afw_user_bindings.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_geometry.h" />
+    <ClInclude Include="FrameWork\AFW\GL\afw_material.h" />
+    <ClInclude Include="FrameWork\AFW\Graphics\afw_color.h" />
+    <ClInclude Include="FrameWork\AFW\Graphics\afw_graphics_node.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_colors.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_attributes.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_indices.h" />
+    <ClInclude Include="FrameWork\AFW\Geometry\afw_entity_object_geometry_base.h" />
+    <ClInclude Include="FrameWork\AFW\Graphics\afw_node_base.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_custom.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_range_widget.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\ImGui_utils.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\ImGui_vec_operators.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_widgets.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\menus.h" />
+    <ClInclude Include="FrameWork\AFW\ImGUI\imgui_gradient\include\imgui_gradient\imgui_gradient.hpp" />
+    <ClInclude Include="FrameWork\AFW\Interface\IconsFontAwesome4.h" />
+    <ClInclude Include="FrameWork\AFW\Objects\afw_camera_base.h" />
+    <ClInclude Include="FrameWork\AFW\Objects\afw_camera_ui_base.h" />
+    <ClInclude Include="FrameWork\AFW\System\afw_file_utilities.h" />
+    <ClInclude Include="FrameWork\AFW\System\afw_input_output.h" />
+    <ClInclude Include="FrameWork\AFW\TimeLine\timeline.h" />
+    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_interval.h" />
+    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_parameters.h" />
+    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_tracks.h" />
+    <ClInclude Include="FrameWork\AFW\Tools\afw_dialogs.h" />
+    <ClInclude Include="FrameWork\AFW\Tools\afw_file_tools.h" />
+    <ClInclude Include="FrameWork\AFW\Tools\afw_string_tools.h" />
+    <ClInclude Include="FrameWork\AFW\Tools\afw_id_key_manager.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_file_utils.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_log.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_logger.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_math_utils.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_psCounter.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_rectangle.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_timer.h" />
+    <ClInclude Include="FrameWork\AFW\Utils\afw_utils.h" />
+    <ClInclude Include="FrameWork\AFW\Application\afw_app_base.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\graph.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\links.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_editor.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_editor_parameters.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_functions.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_group.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_link.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_parameters.h" />
+    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\pins.h" />
+    <ClInclude Include="FrameWork\OGLFW\Application_OGLFW\oglfw_global.h" />
+    <ClInclude Include="FrameWork\OGLFW\Geometry\oglfw_entity_object_geometry.h" />
+    <ClInclude Include="FrameWork\OGLFW\ImGui\oglfw_imgui_glfw.h" />
+    <ClInclude Include="FrameWork\OGLFW\Memory\oglfw_EBO_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Memory\oglfw_VAO_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Memory\oglfw_VBO_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Memory\oglfw_texture.hpp" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_camera_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_cube.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_light.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_plane.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_reference_grid.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_object_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_object_material.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_cameras.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_entities_manager.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_lights.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_object_categories.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_settings.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_definitions.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_components.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_format.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_manager.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_parameters.h" />
+    <ClInclude Include="FrameWork\OGLFW\Shader\oglfw_shader_preprocessor.h" />
+    <ClInclude Include="FrameWork\OGLFW\Widgets\oglfw_parameter_widget_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Window\oglfw_window_settings.h" />
+    <ClInclude Include="FrameWork\OGLFW\Window\glfw_ogl_window.h" />
+    <ClInclude Include="FrameWork\AFW\Window\glfw_window_base.h" />
+    <ClInclude Include="FrameWork\AFW\Window\afw_window_base.h" />
+    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_reference_grid_glsl.h" />
+    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_compute_shader.h" />
+    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_import_compute_expression_code.h" />
+    <ClInclude Include="FrameWork\VWFW\Geometry\vwfw_point_cloud.h" />
+    <ClInclude Include="Source\VW\Editor\Interface\imgui_custom_definitions.h" />
+    <ClInclude Include="Source\VW\Editor\Interface\theme.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\overlay.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\animation_timeline_panel.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\log_panel.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\node_editor_panel.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\parameter_panel.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\camera_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\global_light_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\log_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\parameters_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\scene_node_editor_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\viewport_properties_widget.h" />
+    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_extras.h" />
+    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_functions.h" />
+    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_import_export.h" />
+    <ClInclude Include="Source\VW\Editor\Shader\shader_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_cube\Object\cube_object.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\cart_to_hcp_voxel_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_automata_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_byte_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Compute\voxel_compute_generation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Scene\voxel_hcp_scene_objects.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_parameters_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_basis_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_variables_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shaders_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shader_variables_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_basic_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_interactions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\vw_voxel_exports.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Kernal\voxel_function_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Marching\voxel_hcp_marching_data.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\cart_to_hcp_voxel_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_automata_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_editor_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node_definitions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\Animation\hcp_voxel_translation_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\hcp_voxel_translation_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\Animation\hcp_voxel_interaction_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\hcp_voxel_interaction_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_cart_to_voxel_generator.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_voxel_automata.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_voxel_generator.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\parameters.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_data_storage.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_hcp_object.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Render\voxel_hcp_render.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_brush.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_editor_import_export_.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Shaders\hcp_voxel_editor_render.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_analysis_shader.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_editing_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_generator_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_parameters_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_generation_editor_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_automata_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Scene\hex_surface_scene_objects.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_parameters_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shaders_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shader_variables_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Functions\hex_surface_exports.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Functions\hex_surface_interactions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_brush.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_surface_editor_import_export_.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Shaders\hex_editor_render.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_analysis_shader.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_editing_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_generator_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_parameters_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_generation_editor_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Kernal\hex_surface_function_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_automata_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_editor_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node_definitions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\Animation\hex_surface_translation_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\hex_surface_translation_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\Animation\hex_surface_interaction_animation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\hex_surface_interaction_node.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_automata.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_generator.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_shader_parameters.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_data_storage.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_parameters.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.h" />
+    <ClInclude Include="Source\VW\Modules\Module_plane\Object\plane_object.h" />
+    <ClInclude Include="thirdparty\glad\include\glad\glad.h" />
+    <ClInclude Include="thirdparty\glad\include\KHR\khrplatform.h" />
+    <ClInclude Include="thirdparty\glew\include\GL\eglew.h" />
+    <ClInclude Include="thirdparty\glew\include\GL\glew.h" />
+    <ClInclude Include="thirdparty\glew\include\GL\glxew.h" />
+    <ClInclude Include="thirdparty\glew\include\GL\wglew.h" />
+    <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3.h" />
+    <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3native.h" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\compute_common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\compute_vector_decl.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\compute_vector_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\qualifier.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\setup.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_float.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_half.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_quat.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_vec1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_vec2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_vec3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_vec4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_features.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_fixes.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_noise.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_swizzle.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_swizzle_func.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\_vectorize.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\exponential.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_clip_space.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double2x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double3x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_double4x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float2x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float3x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_float4x4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int2x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int3x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_int4x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_projection.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_transform.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint2x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint3x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\matrix_uint4x4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_double.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_double_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_exponential.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_float.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_float_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_geometric.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_transform.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\quaternion_trigonometric.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_constants.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_int_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_packing.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_reciprocal.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_uint_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\scalar_ulp.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool1_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_bool4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double1_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_double4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float1_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float2_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float3_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_float4_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int1_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_int4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_packing.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_reciprocal.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint1_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint2_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint3_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_uint4_sized.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\vector_ulp.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\ext\_matrix_vectorize.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\fwd.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\geometric.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\glm.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\bitfield.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\color_space.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\constants.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\epsilon.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\matrix_access.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\matrix_integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\matrix_inverse.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\matrix_transform.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\noise.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\packing.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\quaternion.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\random.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\reciprocal.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\round.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\type_aligned.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\type_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\type_ptr.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\ulp.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtc\vec1.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\associated_min_max.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\bit.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\closest_point.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\color_encoding.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\color_space.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\color_space_YCoCg.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\common.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\compatibility.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\component_wise.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\dual_quaternion.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\easing.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\euler_angles.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\extend.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\extended_min_max.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\exterior_product.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\fast_exponential.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\fast_square_root.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\fast_trigonometry.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\functions.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\gradient_paint.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\handed_coordinate_space.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\hash.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\intersect.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\io.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\log_base.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_cross_product.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_decompose.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_factorisation.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_interpolation.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_major_storage.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_operation.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_query.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\matrix_transform_2d.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\mixed_product.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\norm.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\normal.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\normalize_dot.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\number_precision.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\optimum_pow.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\orthonormalize.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\pca.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\perpendicular.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\polar_coordinates.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\projection.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\quaternion.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\range.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\raw_data.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\rotate_normalized_axis.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\rotate_vector.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\scalar_multiplication.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\scalar_relational.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\spline.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\std_based_type.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\string_cast.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\texture.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\transform.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\transform2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\type_aligned.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\type_trait.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\vector_angle.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\vector_query.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\vec_swizzle.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\gtx\wrap.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\integer.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat2x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat2x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat2x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat3x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat3x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat3x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat4x2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat4x3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\mat4x4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\matrix.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\packing.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\trigonometric.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\vec2.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\vec3.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\vec4.hpp" />
+    <ClInclude Include="thirdparty\glm-1.0.1\glm\vector_relational.hpp" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\dirent\dirent.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialog.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialogConfig.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\stb\stb_image.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\stb\stb_image_resize2.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\imGuIZMOquat.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\imguizmo_config.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\vGizmo3D.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\vGizmo3D_config.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\vgMath.h" />
+    <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\vgMath_config.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_glfw.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_opengl3.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_opengl3_loader.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imconfig.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imgui.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imgui_internal.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_rectpack.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_textedit.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_truetype.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\async.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\argv.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\env.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\helpers-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\helpers.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\common-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\common.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\backtracer-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\backtracer.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\circular_q.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\console_globals.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\file_helper-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\file_helper.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\fmt_helper.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg_buffer-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg_buffer.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\mpmc_blocking_q.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\null_mutex.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\os-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\os.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\periodic_worker-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\periodic_worker.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\registry-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\registry.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\synchronous_factory.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\tcp_client-windows.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\tcp_client.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\thread_pool-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\thread_pool.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\udp_client-windows.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\udp_client.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\windows_include.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\bin_to_hex.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\chrono.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\compile.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\fmt.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\ostr.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\ranges.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\std.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\xchar.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\formatter.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\fwd.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\logger-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\logger.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\mdc.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\pattern_formatter-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\pattern_formatter.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\android_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ansicolor_sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ansicolor_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\base_sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\base_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\basic_file_sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\basic_file_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\callback_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\daily_file_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\dist_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\dup_filter_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\hourly_file_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\kafka_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\mongo_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\msvc_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\null_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ostream_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\qt_sinks.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ringbuffer_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\rotating_file_sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\rotating_file_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_color_sinks-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_color_sinks.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_sinks-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_sinks.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\syslog_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\systemd_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\tcp_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\udp_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\wincolor_sink-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\wincolor_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\win_eventlog_sink.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\spdlog-inl.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\spdlog.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\stopwatch.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\tweakme.h" />
+    <ClInclude Include="thirdparty\spdlog\include\spdlog\version.h" />
+    <ClInclude Include="thirdparty\stb_image\include\stb_image.h" />
+    <ClInclude Include="thirdparty\tinyFileDialog\tinyfiledialogs.h" />
+    <ClInclude Include="thirdparty\tinyply\include\tinyply.h" />
+    <ClInclude Include="thirdparty\tinyxml\include\tinyxml2.h" />
+    <ClInclude Include="thirdparty\tiny_obj_loader\include\tiny_obj_loader.h" />
+    <ClInclude Include="thirdparty\utf8\include\utf8.h" />
+    <ClInclude Include="thirdparty\vma\vk_mem_alloc.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FrameWork\AFW\Events\afw_glfw_event.cpp" />
+    <ClCompile Include="FrameWork\AFW\Graphics\afw_graphics_node.cpp" />
+    <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_colors.cpp" />
+    <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_attributes.cpp" />
+    <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_indices.cpp" />
+    <ClCompile Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_range_widget.cpp" />
+    <ClCompile Include="FrameWork\AFW\Objects\afw_camera_base.cpp" />
+    <ClCompile Include="FrameWork\AFW\Objects\afw_camera_ui_base.cpp" />
+    <ClCompile Include="FrameWork\AFW\TimeLine\timeline.cpp" />
+    <ClCompile Include="FrameWork\AFW\TimeLine\timeline_interval.cpp" />
+    <ClCompile Include="FrameWork\AFW\Utils\afw_file_utils.cpp" />
+    <ClCompile Include="FrameWork\AFW\Utils\afw_log.cpp" />
+    <ClCompile Include="FrameWork\AFW\Utils\afw_psCounter.cpp" />
+    <ClCompile Include="FrameWork\AFW\Utils\afw_rectangle.cpp" />
+    <ClCompile Include="FrameWork\AFW\Utils\afw_utils.cpp" />
+    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\graph.cpp" />
+    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\node.cpp" />
+    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\node_group.cpp" />
+    <ClCompile Include="FrameWork\OGLFW\Memory\oglfw_texture.cpp" />
+    <ClCompile Include="FrameWork\OGLFW\Objects\oglfw_light.cpp" />
+    <ClCompile Include="FrameWork\OGLFW\Scene\oglfw_scene_lights.cpp" />
+    <ClCompile Include="FrameWork\OGLFW\Shader\oglfw_shader_base.cpp" />
+    <ClCompile Include="FrameWork\OGLFW\Shader\oglfw_shader_preprocessor.cpp" />
+    <ClCompile Include="Source\VFW_main.cpp" />
+    <ClCompile Include="Source\VW\Editor\Main_Window\Widgets\scene_node_editor_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_bye_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shaders_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shader_variables_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Kernal\voxel_function_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\cart_to_hcp_voxel_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_automata_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_editor_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\hcp_voxel_translation_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\hcp_voxel_interaction_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Render\voxel_hcp_render.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_editor_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Shaders\hcp_voxel_editor_render.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_editing_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_generator_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_parameters_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_generation_editor_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_parameters_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shaders_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shader_variables_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_surface_editor_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Shaders\hex_editor_render.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_editing_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_generator_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_parameters_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_generation_editor_widget.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Kernal\hex_surface_function_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_automata_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_editor_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\hex_surface_translation.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\hex_surface_interaction_node.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.cpp" />
+    <ClCompile Include="thirdparty\glad\src\glad.c" />
+    <ClCompile Include="thirdparty\glm-1.0.1\glm\detail\glm.cpp" />
+    <ClCompile Include="thirdparty\glm-1.0.1\glm\glm.cppm" />
+    <ClCompile Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialog.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\ImGuizmo_quat\imGuIZMOquat.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_glfw.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_opengl3.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_demo.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_draw.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_tables.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_widgets.cpp" />
+    <ClCompile Include="thirdparty\tinyFileDialog\tinyfiledialogs.c" />
+    <ClCompile Include="thirdparty\tinyply\src\tinyply.cpp" />
+    <ClCompile Include="thirdparty\tinyxml\src\tinyxml2.cpp" />
+    <ClCompile Include="thirdparty\tiny_obj_loader\src\tiny_obj_loader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Bin\x64\Release\cshaders\fShader.fs" />
+    <None Include="Bin\x64\Release\cshaders\vShader.vs" />
+    <None Include="README.md" />
+    <None Include="thirdparty\glew\lib\Debug\iso2022\glew32d.exp" />
+    <None Include="thirdparty\glew\lib\Debug\iso2022\glew32sd.pdb" />
+    <None Include="thirdparty\glew\lib\Release\iso2022\glew32.exp" />
+    <None Include="thirdparty\glew\lib\Release\iso2022\glew32s.pdb" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_common_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_exponential.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_exponential_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_geometric.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_geometric_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_integer_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_matrix.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_matrix_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_packing.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_packing_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_trigonometric.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_trigonometric_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_vector_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\func_vector_relational_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_half.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x2.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x3.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat2x4.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x2.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x3.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat3x4.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x2.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x3.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x4.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_mat4x4_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_quat.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_quat_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec1.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec2.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec3.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec4.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec4_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_clip_space.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_projection.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\matrix_transform.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_common_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_exponential.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_geometric.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_transform.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\quaternion_trigonometric.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_constants.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_packing.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_reciprocal.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\scalar_ulp.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_packing.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_reciprocal.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\ext\vector_ulp.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\bitfield.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\color_space.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\constants.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\epsilon.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\matrix_access.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\matrix_inverse.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\matrix_transform.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\noise.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\packing.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\quaternion.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\quaternion_simd.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\random.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\round.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\type_precision.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\type_ptr.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtc\ulp.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\associated_min_max.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\bit.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\closest_point.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\color_encoding.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\color_space.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\color_space_YCoCg.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\common.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\compatibility.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\component_wise.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\dual_quaternion.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\easing.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\euler_angles.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\extend.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\extended_min_max.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\exterior_product.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\fast_exponential.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\fast_square_root.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\fast_trigonometry.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\float_notmalize.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\functions.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\gradient_paint.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\handed_coordinate_space.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\hash.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\integer.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\intersect.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\io.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\log_base.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_cross_product.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_decompose.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_factorisation.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_interpolation.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_major_storage.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_operation.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_query.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\matrix_transform_2d.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\mixed_product.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\norm.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\normal.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\normalize_dot.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\optimum_pow.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\orthonormalize.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\pca.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\perpendicular.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\polar_coordinates.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\projection.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\quaternion.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\raw_data.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\rotate_normalized_axis.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\rotate_vector.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\scalar_relational.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\spline.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\std_based_type.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\string_cast.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\texture.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\transform.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\transform2.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\type_aligned.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\type_trait.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\vector_angle.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\vector_query.inl" />
+    <None Include="thirdparty\glm-1.0.1\glm\gtx\wrap.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="libs\Release\glew32.lib" />
+    <Library Include="libs\Release\glew32s.lib" />
+    <Library Include="thirdparty\glew\lib\Debug\iso2022\glew32d.lib" />
+    <Library Include="thirdparty\glew\lib\Debug\iso2022\glew32sd.lib" />
+    <Library Include="thirdparty\glew\lib\Release\iso2022\glew32.lib" />
+    <Library Include="thirdparty\glew\lib\Release\iso2022\glew32s.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Bin\x64\Release\ctextures\container.jpg" />
+    <Image Include="Bin\x64\Release\ctextures\face.png" />
+    <Image Include="Bin\x64\Release\ctextures\wall.jpg" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

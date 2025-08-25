@@ -1,0 +1,1 @@
+[2025-04-28 10:01:56] INFO: Application GLFW OpenGL window : Virtual Worlds : created.
