@@ -106,12 +106,12 @@ public:
     }
 
     void  export_node_parameter_data(std::fstream& stream) {
-        import_export_hex_surface_automata_rules_class import_export_hex_surface_automata_rules;
-        import_export_hex_surface_automata_rules.hex_surface_automata_rules = hex_automata_byte_rules;
+        //import_export_hex_surface_automata_rules_class import_export_hex_surface_automata_rules;
+        //import_export_hex_surface_automata_rules.hex_surface_automata_rules = hex_automata_byte_rules;
 
-        stream << RULE_DATA_START << std::endl;
-        import_export_hex_surface_automata_rules.write_hex_surface_automata_byte_rules(stream);
-        stream << RULE_DATA_END << std::endl;
+        //stream << RULE_DATA_START << std::endl;
+        //import_export_hex_surface_automata_rules.write_hex_surface_automata_byte_rules(stream);
+        //stream << RULE_DATA_END << std::endl;
     }
 
     bool import_node(std::vector<std::string> lines, int& line_number) {
@@ -119,16 +119,18 @@ public:
     }
 
     bool import_hex_surface_automata_rules(std::vector<std::string> lines, int& line_number) {
-        import_export_hex_surface_automata_rules_class import_export_hex_surface_automata_rules;
-        line_number++;
+        //import_export_hex_surface_automata_rules_class import_export_hex_surface_automata_rules;
+        //line_number++;
 
-        std::cout << "hcp_voxel_automata_node_class::import_hcp_voxel_automata_rules <------ : " << line_number << ":" << lines[line_number] << std::endl;
-        return import_export_hex_surface_automata_rules.read_automata_byte_rules_into_byte_rules_parameters(lines, hex_automata_byte_rules, line_number);
+        //std::cout << "hcp_voxel_automata_node_class::import_hcp_voxel_automata_rules <------ : " << line_number << ":" << lines[line_number] << std::endl;
+        //return import_export_hex_surface_automata_rules.read_automata_byte_rules_into_byte_rules_parameters(lines, hex_automata_byte_rules, line_number);
+
+        return false;// Testing only delete or comment out when testing finished
     }
 
 
 private:
-    hex_surface_automata_widget_class	   hex_surface_automata_widget;
+    hex_surface_automata_widget_class<hex_surface_data_type>	   hex_surface_automata_widget;
 
     void display_voxel_automata_widget(hex_surface_object_class* voxel_hcp_object_to_execute);
 };

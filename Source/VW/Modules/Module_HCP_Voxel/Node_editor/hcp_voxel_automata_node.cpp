@@ -177,20 +177,25 @@ void hcp_voxel_automata_node_class::display_ui(node_id_type current_selected_obj
     }
 
     voxel_hcp_object_class* voxel_hcp_object_to_execute = get_voxel_hcp_object_to_execute();
+
+if (!voxel_hcp_object_to_execute) { printf("hcp_voxel_automata_node_class::display_ui : !voxel_hcp_object_to_execute\n"); }
+
     display_voxel_automata_widget(voxel_hcp_object_to_execute);
 }
 
 void hcp_voxel_automata_node_class::display_voxel_automata_widget(voxel_hcp_object_class *voxel_hcp_object_to_execute) {
-    voxel_hcp_automata_widget.voxel_hcp_object_to_execute = voxel_hcp_object_to_execute;
+    //voxel_hcp_automata_widget.voxel_hcp_object_to_execute = voxel_hcp_object_to_execute;
 
     //if (voxel_hcp_automata_widget.voxel_hcp_object_to_execute) {
     //    if (log_panel != NULL) log_panel->application_log.AddLog("have voxel object to perform automata on.\n");
        // return;
     //}
 
-    voxel_hcp_automata_widget.log_panel = log_panel;
-    voxel_hcp_automata_widget.voxel_hcp_automata_byte_rules = &voxel_hcp_automata_byte_rules;
+    //voxel_hcp_automata_widget.log_panel = log_panel;
+    //voxel_hcp_automata_widget.voxel_hcp_automata_byte_rules = &voxel_hcp_automata_byte_rules;
 
-    voxel_hcp_automata_widget.automata_functions_logging(log_panel);
-    voxel_hcp_automata_widget.display();
+    //voxel_hcp_automata_widget.automata_functions_logging(log_panel);
+   // voxel_hcp_automata_widget.display();
+
+    voxel_hcp_automata_widget.display(voxel_hcp_object_to_execute);
 }

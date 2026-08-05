@@ -1,7 +1,7 @@
 #pragma once
 #include <vector>
 
-//#include <Source/Modules/Module_Voxel_Byte/Editor/Scene/voxel_hcp_scene_objects.h>
+#include "../Editor/Scene/hex_surface_scene_objects.h"
 
 #include <Source/VW/Editor/Main_Window/Panels/log_panel.h>
 
@@ -26,7 +26,7 @@ public:
 
 	log_panel_class* log_panel = NULL;
 
-	std::vector <hex_surface_automata_rule_struct_type>   hex_surface_automata_rules;
+	std::vector <hex_surface_automata_byte_rule_struct_type>   hex_surface_automata_rules;
 	hex_surface_automata_generator_parameters_struct_type hex_surface_automata_generator_parameters;
 
 	hex_surface_object_class *cloud = NULL;                          // Pointer to the hex surface data object that is to have cellula Automata rules applied to
@@ -50,7 +50,7 @@ public:
 
 	// Return if a cellular automata rule is met for the hex suface matrix at location x_index, y_index, z_index = 0
 	// A cellular automata rule is met if all nieghbor hex surface cells rules apply
-	bool hex_surface_automata_rule_met(hex_surface_automata_rule_struct_type hex_surface_automata_byte_rule, int step, hex_surface_index_data_type x_index, hex_surface_index_data_type y_index, hex_surface_index_data_type z_index);
+	bool hex_surface_automata_rule_met(hex_surface_automata_byte_rule_struct_type hex_surface_automata_byte_rule, int step, hex_surface_index_data_type x_index, hex_surface_index_data_type y_index, hex_surface_index_data_type z_index);
 
 	// Get all the hex suface neighbor cell values of hex cell at matrix location x_index, y_index, z_index = 0  stored in a std::vector list
 	std::vector<hex_surface_data_type> get_hex_surface_neighbours_state(hex_surface_index_data_type x_index, hex_surface_index_data_type y_index, hex_surface_index_data_type z_index);

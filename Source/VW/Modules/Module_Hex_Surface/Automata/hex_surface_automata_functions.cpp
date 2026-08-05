@@ -1,11 +1,11 @@
 #include "hex_surface_automata_functions.h"
 
-//#include <Source/Modules/Module_Voxel_Byte/Editor/Scene/voxel_hcp_scene_objects.h>
+//#include <Source/Modules/Module_Voxel_Byte/Editor/Scene/voxel_hex_scene_objects.h>
 
 int hex_surface_automata_functions_class::get_max_hex_surface_automata_step_value() {
 	int max_number_steps = 0;
-	for (hex_surface_automata_rule_struct_type hcp_automata_rule : hex_surface_automata_rules) {
-		if (hcp_automata_rule.end_step > max_number_steps) max_number_steps = hcp_automata_rule.end_step;
+	for (hex_surface_automata_byte_rule_struct_type hex_automata_rule : hex_surface_automata_rules) {
+		if (hex_automata_rule.end_step > max_number_steps) max_number_steps = hex_automata_rule.end_step;
 	}
 
 	return max_number_steps;
@@ -176,7 +176,7 @@ bool hex_surface_automata_functions_class::perform_hex_surface_automata_rules(u_
 	// A future implementation considered is to put all rules that are met into an array and through a selection process the rule that is applied is chosen
 	// via an option of first rule or by a randome process that can include biased outcomes
 //QMessageBox::information(0, "perform_hex_surface_automata_rules", "here01", QMessageBox::Ok);
-	for (hex_surface_automata_rule_struct_type hex_surface_automata_rule : hex_surface_automata_rules) {
+	for (hex_surface_automata_byte_rule_struct_type hex_surface_automata_rule : hex_surface_automata_rules) {
 		if (hex_surface_automata_rule.active_rule && !automata_rule_met) {
 			if (hex_surface_automata_rule_met(hex_surface_automata_rule, step, x_index, y_index, z_index)) {
 				// this method of determining the value of the hex surface status when more than one rule is met can be chnaged
@@ -213,7 +213,7 @@ bool hex_surface_automata_functions_class::perform_hex_surface_automata_rules(u_
 
 // Return if a cellular automata rule is met for the hex suface matrix at location x_index, y_index, z_index = 0
 // A cellular automata rule is met if all nieghbor hex surface cells rules apply
-bool hex_surface_automata_functions_class::hex_surface_automata_rule_met(hex_surface_automata_rule_struct_type hex_surface_automata_byte_rule, int step, hex_surface_index_data_type x_index, hex_surface_index_data_type y_index, hex_surface_index_data_type z_index) {
+bool hex_surface_automata_functions_class::hex_surface_automata_rule_met(hex_surface_automata_byte_rule_struct_type hex_surface_automata_byte_rule, int step, hex_surface_index_data_type x_index, hex_surface_index_data_type y_index, hex_surface_index_data_type z_index) {
 	if (step >= hex_surface_automata_byte_rule.end_step || step < hex_surface_automata_byte_rule.start_step) return false;
 	//QMessageBox::information(0, "hex_surface_autoamta_rule_met", "hex_surface_automata_rule_met 000 "+std::string::number(x_index)+":"+std::string::number(y_index)+":"+std::string::number(z_index), QMessageBox::Ok);
 	std::vector<hex_surface_data_type> hex_surface_neighbours_state = get_hex_surface_neighbours_state(x_index, y_index, z_index);

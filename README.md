@@ -22,6 +22,15 @@ As there was nothing that could be found that resembles this concept and idea, i
 
 The intent is also to have this concept and idea completely open source and any derivation free of copywrite or any other retriction that could be imposed.
 
+## Update  5 August 2026 :
+
+The automata function has been totaly replaced with a version that utilises a much easier method of utilising a paser model structure where the user enters a limited C/C++ like code to define the conditions or rules of an celluar automata model.
+See the documentations for more detail.
+
+The Animation module may no longer work and it is decided that the complexity of having an animation feature needs revising and rewriting.
+
+It may be that this whole project needs revision and rewiting, but the intended prototyping and woking out of concepts has been completed. 
+
 ## Installation:
 
 This project is a Visual Studio 2022 ISO C++ 20 Standard project set up for windows.

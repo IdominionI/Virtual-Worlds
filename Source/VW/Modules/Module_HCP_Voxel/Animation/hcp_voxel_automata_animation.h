@@ -15,7 +15,8 @@ public:
 
 	// It may be that in future with some altered code this using a pointer to the master voxel_hcp_automata_widget class
 	// does not work and this pointer becomes a local variable that needs initialisation 
-	voxel_hcp_automata_widget_class *voxel_hcp_automata_widget = nullptr;
+	//voxel_hcp_automata_widget_class *voxel_hcp_automata_widget = nullptr;
+	hcp_surface_automata_widget_class<int> *voxel_hcp_automata_widget = nullptr;
 
 	bool setup_animation_data(animation_data_struct_type animation_settings) {
 //std::cout << "hcp_animation_object_class:setup_animation_data : in setup_animation_data\n";
@@ -41,13 +42,13 @@ public:
 	void perform_animation_for_frame(int frame, int track) {
 //std::cout << "hcp_voxel_automata_animation_object_class:perform_animation_for_frame : in perform_animation_for_frame hcp_voxel_automata_animation_object_class\n";
 
-		if(!voxel_hcp_automata_widget) return ;
+		//if(!voxel_hcp_automata_widget) return ;
 
-		switch (animation_data.animation_action){
-			case animation_action_enum::play        : {std::cout << "play :\n";voxel_hcp_automata_widget->next_step_automata_execution(); break;}
-			case animation_action_enum::step_forward: {std::cout << "step_forward :\n"; voxel_hcp_automata_widget->next_step_automata_execution();  break;}
-			// Automata cannot be animated in reverse motion as next step is a function of the current voxel state 
-		}
+		//switch (animation_data.animation_action){
+		//	case animation_action_enum::play        : {std::cout << "play :\n";voxel_hcp_automata_widget->next_step_automata_execution(); break;}
+		//	case animation_action_enum::step_forward: {std::cout << "step_forward :\n"; voxel_hcp_automata_widget->next_step_automata_execution();  break;}
+		//	// Automata cannot be animated in reverse motion as next step is a function of the current voxel state 
+		//}
 	}
 
 private:

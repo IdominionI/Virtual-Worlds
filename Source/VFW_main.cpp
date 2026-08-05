@@ -40,6 +40,8 @@
 #include <FrameWork/OGLFW/Scene/oglfw_reference_grid_glsl.h>
 #include <FrameWork/OGLFW/Objects/oglfw_reference_grid.h>
 
+#include "VW/Common/vw_application_parameters.h" // +++++++
+
 class app_test_class : public afw_app_base_class {
 public:
     app_test_class() {}

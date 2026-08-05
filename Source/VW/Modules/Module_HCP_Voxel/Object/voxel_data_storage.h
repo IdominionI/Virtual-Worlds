@@ -52,6 +52,9 @@ public:
 	// Paramater Data required to define, store and retrieve a model of a 3D HCP voxel matrix
 	// and to translate to and from this 3D HCP voxel matrix coordinates to Cartesian coordinates,
 
+	//grid_value_data_type_enum hcp_grid_value_data_type = hcp_grid_value_data_type_enum::nan; // The datatype of the hexagonal grid of this hex_grid_base_class object
+	grid_value_data_type_enum hcp_grid_value_data_type = grid_value_data_type_enum::Integer; // The datatype of the hexagonal grid of this hex_grid_base_class object
+
 	float	     voxel_size           = 1.0f;
 	glm::vec3    matrix_origin        = { 0.0,0.0,0.0 };
 	glm::vec3    matrix_coordinate_scale_factors = { 1.0,1.0,1.0 }; // axis scale that each index node multiplied by to give real world x,y,z corrdinate value

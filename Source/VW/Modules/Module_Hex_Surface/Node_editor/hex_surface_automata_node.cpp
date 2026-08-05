@@ -179,11 +179,11 @@ void hex_surface_automata_node_class::display_ui(node_id_type current_selected_o
 }
 
 void hex_surface_automata_node_class::display_voxel_automata_widget(hex_surface_object_class* hex_surface_object_to_execute) {
-    hex_surface_automata_widget.hex_surface_object_to_execute = hex_surface_object_to_execute;
+    //hex_surface_automata_widget.hex_surface_object_to_execute = hex_surface_object_to_execute;
 
-    hex_surface_automata_widget.log_panel = log_panel;
-    hex_surface_automata_widget.hex_surface_automata_rules = &hex_automata_byte_rules;
+    //hex_surface_automata_widget.log_panel = log_panel;
+    //hex_surface_automata_widget.hex_surface_automata_rules = &hex_automata_byte_rules;
 
-    hex_surface_automata_widget.automata_functions_logging(log_panel);
-    hex_surface_automata_widget.display();
+    //hex_surface_automata_widget.automata_functions_logging(log_panel);
+    hex_surface_automata_widget.display(hex_surface_object_to_execute);
 }

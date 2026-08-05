@@ -1,4 +1,4 @@
-#include "hex_automata_widget.h"
+/*#include "hex_automata_widget.h"
 
 #include <thirdparty/ImGUI/imgui_docking/imgui.h>
 #include <FrameWork/AFW/Common/afw_definitions.h>
@@ -324,76 +324,13 @@ printf("automata_paused == true\n");
 	}
 
 
-	void hex_surface_automata_widget_class::thread_next_step_voxel_automata() {
-printf ("thread_next_step_voxel_automata 00");
-/*
-		if (current_selected_enity_id < 0) {
-			if (log_panel != NULL) log_panel->application_log.AddLog("ERROR", "next_step_voxel_automata_thread():: No voxel hcp object specified to execute");
-			return;
-		}
-
-printf("thread_next_step_voxel_automata 01 : ");
-
-		automata_stopped = false;
-
-		// Saving Voxel automata data not needed as the automata data is directly saved and stord by this editor
-		//Save Automata rules to execute for selected voxel object
-		//save_current_automata_data()
-
-		// set automata object to execute automata function data on
-		voxel_automata_hcp_functions.hex_surface_object_to_execute = hex_surface_object_to_execute;
-		voxel_automata_hcp_functions.cloud                       = hex_surface_object_to_execute;
-		voxel_automata_hcp_functions.voxel_hcp_automata_rules    = hex_surface_object_to_execute->hex_surface_object_data.hex_surface_automata_rules;
-//printf("thread_next_step_voxel_automata 02 : ");
-
-		// following is to update the progress bar
-		int max_step_value = voxel_automata_hcp_functions.get_max_voxel_automata_step_value();
-
-//printf("thread_next_step_voxel_automata 03 : %i ",max_step_value);
-
-		number_automata_steps = max_step_value;
-
-		if (current_automata_step <= max_step_value)
-			if (thread_perform_automata_step(current_automata_step)) {
-				current_automata_step++;
-				progress =  ((float)current_automata_step/ (float) max_step_value);
-			}
-*/
 		automata_stopped = true;
 
 printf("thread_next_step_voxel_automata 04 : ");
 	}
 
-	bool hex_surface_automata_widget_class::thread_perform_automata_step(int step) {
-printf("INFO : thread_perform_automata_step 00 : %i\n" , step);
-/*
-		if (!voxel_automata_hcp_thread_functions.perform_voxel_automata_generation(step)) return false;
-//printf("INFO","perform_automata_step 01 : %i",step);
-
-		//####### GET RENDER OBJECT THAT HAS GEOMETRY DATA AND UPDATE #######
-		scene_node_class <render_object_class> *scene_voxel_object = scene_manager->get_render_object(current_selected_enity_id);
-//printf("voxel_hcp_autmoata_widget_class :: execute_voxel_function 11111\n");
-
-		if (scene_voxel_object == NULL) {
-			if (log_panel != NULL) log_panel->application_log.AddLog("ERROR : Voxel Automata : Could not find voxel in the scene to update geometry data.\n");
-//printf("voxel_hcp_autmoata_widget_class 22222 scene_voxel_object == NULL.\n");
-			return false;
-		}
-		else {
-//printf("voxel_hcp_autmoata_widget_class 33333 scene_voxel_object != NULL.\n");
-
-			if (!voxel_hcp_render.update_geometry_vertex_cloud_data(&hex_surface_object_to_execute->point_cloud, scene_voxel_object, log_panel)) {
-				if (log_panel != NULL) log_panel->application_log.AddLog("ERROR :Voxel Automata : Scene voxel object geometry could not be updated.\n");
-//printf("voxel_hcp_autmoata_widget_class 44444 not updated\n");
-				return false;
-			}
-
-//printf("voxel_hcp_autmoata_widget_class :: execute_voxel_function 55555\n");
-		}
-*/
-		return true;
-	}
 
 	void hex_surface_automata_widget_class::automata_functions_logging(log_panel_class* log_panel) {
 		hex_surface_automata_functions.log_panel = log_panel;
 	}
+*/

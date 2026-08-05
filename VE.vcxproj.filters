@@ -1611,12 +1611,6 @@
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_parameters_widget.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_basis_widget.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -1645,9 +1639,6 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Compute\voxel_compute_generation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_byte_import_export.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.h">
@@ -1689,12 +1680,6 @@
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_automata_animation.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_automata.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -1720,9 +1705,6 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.h">
@@ -1837,6 +1819,93 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\Widgets\oglfw_parameter_widget_base.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\mappings.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\null_joystick.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\null_platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\win32_joystick.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\win32_platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\win32_thread.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\win32_time.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\glfw\src\wl_platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_rules_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_results_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\hcp_automata_dt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Parser\functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Parser\parser_definitions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_logic_parser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Common\vw_application_parameters.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_logic_parser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_rules_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_results_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_automata_dt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -2003,12 +2072,6 @@
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -2027,19 +2090,10 @@
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_bye_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_range_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.cpp">
@@ -2052,9 +2106,6 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.cpp">
@@ -2121,6 +2172,93 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="thirdparty\ImGUI\ImGuizmo_quat\imGuIZMOquat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\egl_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\null_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\null_joystick.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\null_monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\null_window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\platform.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\vulkan.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\wgl_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_joystick.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_module.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_thread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\win32_window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\wl_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\wl_monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\wl_window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\glfw\src\osmesa_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

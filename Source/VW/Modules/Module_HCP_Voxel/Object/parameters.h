@@ -1,10 +1,14 @@
 #pragma once
 
+#include "Source/VW/Common/vw_application_parameters.h"
+
 /*
 	Definitions that define the parameters values and
 	data types that define the generation and display
 	of a 3D HCP voxel volume.
 */
+
+typedef grid_value_data_type_enum hcp_grid_value_data_type_enum;
 
 enum class data_storage_type_enum { red, green, blue, alpha, value };
 

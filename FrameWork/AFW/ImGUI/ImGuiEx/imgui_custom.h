@@ -31,7 +31,15 @@ struct Input_Filters
             return 0;
         return 1;
     }
+
+    static int number(ImGuiInputTextCallbackData* data)
+    {
+        if (data->EventChar < 256 && strchr("0123456789.-e^", (char)data->EventChar))
+            return 0;
+        return 1;
+    }
 };
+
 
 /*
     function to customise the apperance of the ImGui interface

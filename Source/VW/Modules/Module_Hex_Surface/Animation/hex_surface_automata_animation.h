@@ -5,6 +5,7 @@
 #include "../Object/hex_surface_object.h"
 
 #include "../Editor/Widgets/hex_generator_widget.h"
+//#include "../Editor/Widgets/hex_automata_widget.h"
 #include "../Editor/Widgets/hex_automata_widget.h"
 
 #define TIMELINE_OBJECT_DATA_TYPE_ID_HEX_SURFACE_AUTOMATA 1201
@@ -15,7 +16,8 @@ public:
 
 	// It may be that in future with some altered code this using a pointer to the master voxel_hcp_automata_widget class
 	// does not work and this pointer becomes a local variable that needs initialisation 
-	hex_surface_automata_widget_class* hex_surface_automata_widget = nullptr;
+	//hex_surface_automata_widget_class* hex_surface_automata_widget = nullptr;
+	hex_surface_automata_widget_class<hex_surface_data_type>* hex_surface_automata_widget = nullptr;
 
 	bool setup_animation_data(animation_data_struct_type animation_settings) {
 //std::cout << "hcp_animation_object_class:setup_animation_data : in setup_animation_data\n";
@@ -47,8 +49,8 @@ public:
 		if (!hex_surface_automata_widget) return;
 
 		switch (animation_data.animation_action) {
-			case animation_action_enum::play: {std::cout << "play :\n"; hex_surface_automata_widget->next_step_automata_execution(); break; }
-			case animation_action_enum::step_forward: {std::cout << "step_forward :\n"; hex_surface_automata_widget->next_step_automata_execution();  break; }
+			//case animation_action_enum::play: {std::cout << "play :\n"; hex_surface_automata_widget->next_step_automata_execution(); break; }
+			//case animation_action_enum::step_forward: {std::cout << "step_forward :\n"; hex_surface_automata_widget->next_step_automata_execution();  break; }
 			// Automata cannot be animated in reverse motion as next step is a function of the current voxel state 
 		}
 	}

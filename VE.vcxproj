@@ -113,7 +113,7 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_DEBUG;DEBUG;_GLFW_WIN32;UNICODE;_UNICODE;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release";GLEW_STATIC;CONSOLE</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <UndefinePreprocessorDefinitions>%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
@@ -122,7 +122,7 @@
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>$(ProjectDir)libs\Debug\glfw3.lib;$(ProjectDir)libs\Debug\glew32d.lib;$(ProjectDir)libs\Debug\spdlogd.lib;$(ProjectDir)libs\Debug\assimp-vc142-mtd.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>$(ProjectDir)libs\Debug\glew32d.lib;$(ProjectDir)libs\Debug\spdlogd.lib;$(ProjectDir)libs\Debug\assimp-vc142-mtd.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -131,7 +131,7 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_NDEBUG;_GLFW_WIN32;UNICODE;_UNICODE;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release";GLEW_STATIC</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <UndefinePreprocessorDefinitions>%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
@@ -144,7 +144,7 @@
       <EnableCOMDATFolding>true</EnableCOMDATFolding>
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>$(ProjectDir)libs\Release\glfw3.lib;$(ProjectDir)libs\Release\glew32.lib;$(ProjectDir)libs\Release\spdlog.lib;$(ProjectDir)libs\Release\assimp-vc142-mtd.lib;$(ProjectDir)libs\Release\imgui_gradient.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>$(ProjectDir)libs\Release\glew32.lib;$(ProjectDir)libs\Release\spdlog.lib;$(ProjectDir)libs\Release\assimp-vc142-mtd.lib;$(ProjectDir)libs\Release\imgui_gradient.lib;opengl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -243,6 +243,7 @@
     <ClInclude Include="FrameWork\VWFW\Compute\vwfw_compute_shader.h" />
     <ClInclude Include="FrameWork\VWFW\Compute\vwfw_import_compute_expression_code.h" />
     <ClInclude Include="FrameWork\VWFW\Geometry\vwfw_point_cloud.h" />
+    <ClInclude Include="Source\VW\Common\vw_application_parameters.h" />
     <ClInclude Include="Source\VW\Editor\Interface\imgui_custom_definitions.h" />
     <ClInclude Include="Source\VW\Editor\Interface\theme.h" />
     <ClInclude Include="Source\VW\Editor\Main_Window\overlay.h" />
@@ -264,9 +265,11 @@
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\cart_to_hcp_voxel_animation.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_animation.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_automata_animation.h" />
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_byte_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\hcp_automata_dt.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Compute\voxel_compute_generation.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_results_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Scene\voxel_hcp_scene_objects.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.h" />
@@ -281,6 +284,7 @@
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shaders_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shader_variables_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_rules_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_basic_functions.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_interactions.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\vw_voxel_exports.h" />
@@ -301,6 +305,8 @@
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\parameters.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_data_storage.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_hcp_object.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_logic_parser.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Render\voxel_hcp_render.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_brush.h" />
     <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_editor_import_export_.h" />
@@ -313,12 +319,14 @@
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_animation.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_automata_animation.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_automata_dt.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Scene\hex_surface_scene_objects.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.h" />
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_results_widget.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_rules_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.h" />
@@ -351,8 +359,12 @@
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_data_storage.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_parameters.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_functions.h" />
+    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_logic_parser.h" />
     <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.h" />
     <ClInclude Include="Source\VW\Modules\Module_plane\Object\plane_object.h" />
+    <ClInclude Include="Source\VW\Parser\functions.h" />
+    <ClInclude Include="Source\VW\Parser\parser_definitions.h" />
     <ClInclude Include="thirdparty\glad\include\glad\glad.h" />
     <ClInclude Include="thirdparty\glad\include\KHR\khrplatform.h" />
     <ClInclude Include="thirdparty\glew\include\GL\eglew.h" />
@@ -361,6 +373,16 @@
     <ClInclude Include="thirdparty\glew\include\GL\wglew.h" />
     <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3.h" />
     <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3native.h" />
+    <ClInclude Include="thirdparty\glfw\src\internal.h" />
+    <ClInclude Include="thirdparty\glfw\src\mappings.h" />
+    <ClInclude Include="thirdparty\glfw\src\null_joystick.h" />
+    <ClInclude Include="thirdparty\glfw\src\null_platform.h" />
+    <ClInclude Include="thirdparty\glfw\src\platform.h" />
+    <ClInclude Include="thirdparty\glfw\src\win32_joystick.h" />
+    <ClInclude Include="thirdparty\glfw\src\win32_platform.h" />
+    <ClInclude Include="thirdparty\glfw\src\win32_thread.h" />
+    <ClInclude Include="thirdparty\glfw\src\win32_time.h" />
+    <ClInclude Include="thirdparty\glfw\src\wl_platform.h" />
     <ClInclude Include="thirdparty\glm-1.0.1\glm\common.hpp" />
     <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\compute_common.hpp" />
     <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\compute_vector_decl.hpp" />
@@ -659,6 +681,7 @@
     <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_rectpack.h" />
     <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_textedit.h" />
     <ClInclude Include="thirdparty\ImGUI\imgui_docking\imstb_truetype.h" />
+    <ClInclude Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.h" />
     <ClInclude Include="thirdparty\spdlog\include\spdlog\async.h" />
     <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger-inl.h" />
     <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger.h" />
@@ -783,13 +806,12 @@
     <ClCompile Include="FrameWork\OGLFW\Shader\oglfw_shader_preprocessor.cpp" />
     <ClCompile Include="Source\VFW_main.cpp" />
     <ClCompile Include="Source\VW\Editor\Main_Window\Widgets\scene_node_editor_widget.cpp" />
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_bye_import_export.cpp" />
+    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.cpp" />
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.cpp" />
@@ -814,7 +836,6 @@
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.cpp" />
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_rules_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.cpp" />
@@ -837,6 +858,30 @@
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.cpp" />
     <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.cpp" />
     <ClCompile Include="thirdparty\glad\src\glad.c" />
+    <ClCompile Include="thirdparty\glfw\src\context.c" />
+    <ClCompile Include="thirdparty\glfw\src\egl_context.c" />
+    <ClCompile Include="thirdparty\glfw\src\init.c" />
+    <ClCompile Include="thirdparty\glfw\src\input.c" />
+    <ClCompile Include="thirdparty\glfw\src\monitor.c" />
+    <ClCompile Include="thirdparty\glfw\src\null_init.c" />
+    <ClCompile Include="thirdparty\glfw\src\null_joystick.c" />
+    <ClCompile Include="thirdparty\glfw\src\null_monitor.c" />
+    <ClCompile Include="thirdparty\glfw\src\null_window.c" />
+    <ClCompile Include="thirdparty\glfw\src\osmesa_context.c" />
+    <ClCompile Include="thirdparty\glfw\src\platform.c" />
+    <ClCompile Include="thirdparty\glfw\src\vulkan.c" />
+    <ClCompile Include="thirdparty\glfw\src\wgl_context.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_init.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_joystick.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_module.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_monitor.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_thread.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_time.c" />
+    <ClCompile Include="thirdparty\glfw\src\win32_window.c" />
+    <ClCompile Include="thirdparty\glfw\src\window.c" />
+    <ClCompile Include="thirdparty\glfw\src\wl_init.c" />
+    <ClCompile Include="thirdparty\glfw\src\wl_monitor.c" />
+    <ClCompile Include="thirdparty\glfw\src\wl_window.c" />
     <ClCompile Include="thirdparty\glm-1.0.1\glm\detail\glm.cpp" />
     <ClCompile Include="thirdparty\glm-1.0.1\glm\glm.cppm" />
     <ClCompile Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialog.cpp" />
@@ -848,6 +893,7 @@
     <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_draw.cpp" />
     <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_tables.cpp" />
     <ClCompile Include="thirdparty\ImGUI\imgui_docking\imgui_widgets.cpp" />
+    <ClCompile Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.cpp" />
     <ClCompile Include="thirdparty\tinyFileDialog\tinyfiledialogs.c" />
     <ClCompile Include="thirdparty\tinyply\src\tinyply.cpp" />
     <ClCompile Include="thirdparty\tinyxml\src\tinyxml2.cpp" />

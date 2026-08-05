@@ -6,13 +6,11 @@
 
 #include "../../Object/voxel_hcp_object.h"
 #include "../../Kernal/voxel_function_import_export.h"
-#include "../../Automata/automata_byte_import_export.h"
 
 class voxel_hcp_scene_objects_class : public vw_scene_objects_category_class{
 
 	voxel_function_import_export_class      voxel_function_import_export;
 	voxel_texture_import_export_class       voxel_texture_import_export;
-	import_export_byte_automata_rules_class import_export_byte_automata_rules;
 
 public:
 

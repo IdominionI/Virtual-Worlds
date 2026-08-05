@@ -69,5 +69,5 @@ void voxel_hcp_parameters_editor_widget_class::display_voxel_editing_widget(voxe
 	hcp_voxel_editor_editing_widget.log_panel = log_panel;
 	hcp_voxel_editor_editing_widget.current_selected_entity_id = current_selected_object_id;
 
-	hcp_voxel_editor_editing_widget	.display();
+	hcp_voxel_editor_editing_widget.display();
 }

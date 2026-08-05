@@ -1,5 +1,7 @@
 #pragma once
 
+#include <Source/VW/Common/vw_application_parameters.h>
+
 /*
 	Definitions that define the parameters values and
 	data types that define the generation and display
@@ -27,6 +29,8 @@ struct hex_surface_index_data_type_index_struct_type {
 };
 
 typedef hex_surface_index_data_type_index_struct_type hex_index_vector;
+
+typedef grid_value_data_type_enum hex_surface_grid_value_data_type;
 
 enum class hex_surface_data_storage_type_enum { red, green, blue, alpha, value };
 

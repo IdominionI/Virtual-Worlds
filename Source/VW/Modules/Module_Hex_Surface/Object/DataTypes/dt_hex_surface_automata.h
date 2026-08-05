@@ -43,7 +43,7 @@ struct hex_automata_neighbour_rule_condition_struct_type {
 	hex_surface_data_type upper_rule_value        = hex_surface_data_type(0);
 };
 
-struct hex_surface_automata_rule_struct_type {
+struct hex_surface_automata_byte_rule_struct_type {
 	std::string           name                     = "rule";
 	bool                  active_rule              = false;
 	hex_surface_data_type hex_state        = hex_surface_data_type(0); // Ambition to have a function to offer calculting a value using neighbour values

@@ -11,12 +11,12 @@ void hex_surface_object_class::clear_shader_variables() {
 }
 
 bool hex_surface_object_class::automata_rule_within_frame(int frame) {
-	bool is_within_animation_frame = false;
-	for (hex_surface_automata_rule_struct_type autmata_rule : hex_surface_object_data.hex_surface_automata_rules) {
-		if (frame >= autmata_rule.start_step && frame <= autmata_rule.end_step) is_within_animation_frame = true;
-	}
+	//bool is_within_animation_frame = false;
+	//for (hex_surface_automata_rule_struct_type autmata_rule : hex_surface_object_data.hex_surface_automata_rules) {
+	//	if (frame >= autmata_rule.start_step && frame <= autmata_rule.end_step) is_within_animation_frame = true;
+	//}
 
-	return is_within_animation_frame;
+	//return is_within_animation_frame;
 }
 
 //bool hex_surface_object_class::define_vbo_vertices(int min_hex_surface_value, int  max_hex_surface_value) {

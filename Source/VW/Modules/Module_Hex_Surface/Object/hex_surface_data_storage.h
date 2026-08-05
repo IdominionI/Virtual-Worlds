@@ -6,12 +6,15 @@
 #include <FrameWork/OGLFW/Shader/oglfw_shader_parameters.h>
 #include <Framework/OGLFW/Shader/oglfw_shader_components.h>
 
+#include <Source/VW/Common/vw_application_parameters.h>
+
 #include "hex_surface_parameters.h"
 
 #include "Datatypes/dt_hex_surface_generator.h"
 #include "Datatypes/dt_hex_surface_shader_parameters.h"
 //**** proposed to be included in hex surface object class
 #include "DataTypes/dt_hex_surface_automata.h"
+#include "../Automata/hex_automata_dt.h"
 
 /*
 	hex_surface_object_data_class
@@ -35,6 +38,8 @@ typedef int index_data_type;
 
 class hex_surface_object_data_class {
 public:
+
+	grid_value_data_type_enum hex_surface_grid_value_data_type = grid_value_data_type_enum::Float; // The datatype of the hexagonal grid of this hex_grid_base_class object
 
 	float	      hex_size                      = 1.0f;
 	glm::vec2     grid_origin                   = { 0.0,0.0 };
