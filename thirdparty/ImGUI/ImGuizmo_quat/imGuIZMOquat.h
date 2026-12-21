@@ -90,7 +90,7 @@ struct imguiGizmo
 #endif
     vec3 axesVecModifier{ reverseAxisX, reverseAxisY, reverseAxisZ };
 
-    enum      {                              //0b0000'0000, //C++14 notation
+    enum      {              //0b0000'0000, //C++14 notation
                 mode3Axes          = 0x0001, //0b0000'0001,
                 modeDirection      = 0x0002, //0b0000'0010,
                 modeDirPlane       = 0x0004, //0b0000'0100,
@@ -144,7 +144,7 @@ struct imguiGizmo
 /// @code
 ///        imguiGizmo::resizeAxesOf(vec3(.5, 2, 3));    //  vec3(axesLen, axesThick, coneThick)
 ///        ImGui::gizmo3D("##a11", position, rotation);
-///                                                     // until not restoring all widgets are draw with this sizes
+///                                     // until not restoring all widgets are draw with this sizes
 ///        imguiGizmo::restoreAxesSize();               // restore at default axes length
 /// @endcode
 /// @note There is no a stack: a new call (w/o restoring) overwrite default values with previous ones
@@ -155,7 +155,7 @@ struct imguiGizmo
 /// @code
 ///        imguiGizmo::resizeAxesOf(vec3(.5, 2, 3));    //  vec3(axesLen, axesThick, coneThick)
 ///        ImGui::gizmo3D("##a11", position, rotation);
-///                                                     // until not restoring all widgets are draw with this sizes
+///                                     // until not restoring all widgets are draw with this sizes
 ///        imguiGizmo::restoreAxesSize();               // restore at default axes length
 /// @endcode
 /// @note There is no a stack: a new call (w/o restoring) overwrite default values with previous ones

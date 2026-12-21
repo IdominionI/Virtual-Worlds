@@ -438,7 +438,7 @@ TEMPLATE_TYPENAME_T inline T *value_ptr(const MAT3_T &m) { return const_cast<T *
 TEMPLATE_TYPENAME_T inline T *value_ptr(const MAT4_T &m) { return const_cast<T *>(&m.m00); }
 
 TEMPLATE_TYPENAME_T inline QUAT_T::Quat(const MAT3_T &m) {  // experimental implementation: personal optimization, not full tested but well documented
-    T val;                                                  // credits: https://d3cw3dd2w32x2b.cloudfront.net/wp-content/uploads/2015/01/matrix-to-quat.pdf
+    T val;                                  // credits: https://d3cw3dd2w32x2b.cloudfront.net/wp-content/uploads/2015/01/matrix-to-quat.pdf
     auto getSqrt = [&](const QUAT_T &q) { return q * T(0.5) / sqrt(val); };
     if (m.m22 < 0) {
         if (m.m00 > m.m11)

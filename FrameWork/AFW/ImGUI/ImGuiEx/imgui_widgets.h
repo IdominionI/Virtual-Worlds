@@ -3,8 +3,8 @@
 #include <string>
 #include <iostream>// Testing only comment out when not in use
 
-#include <thirdparty/ImGUI/imgui_docking/imgui.h>
-#include <thirdparty/ImGUI/imgui_docking/imgui_internal.h>
+#include <ThirdParty/ImGui/imgui_docking/imgui.h>
+#include <ThirdParty/ImGui/imgui_docking/imgui_internal.h>
 
 #include "imgui_custom.h"
 #include <glm/glm.hpp>
@@ -139,7 +139,8 @@ static void draw_vec3_widget(const std::string& label, glm::vec3& values, float 
 	ImGui::PushMultiItemsWidths(3, ImGui::CalcItemWidth());
 	ImGui::PushStyleVar(ImGuiStyleVar_ItemSpacing, ImVec2{ 0, 0 });
 
-	float lineHeight = GImGui->Font->FontSize + GImGui->Style.FramePadding.y * 2.0f;
+	//float lineHeight = GImGui->Font->FontSize + GImGui->Style.FramePadding.y * 2.0f;
+	float lineHeight = GImGui->FontSize + GImGui->Style.FramePadding.y * 2.0f;
 	ImVec2 buttonSize = { lineHeight + 3.0f, lineHeight };
 
 	ImGui::PushFont(boldFont);
@@ -202,7 +203,7 @@ static bool checkbox(std::string id_string, std::string description, float x_pos
 	//	case imgui_text_location_enum::below: { box_x = x_pos+ x_offset; box_y = y_pos - x_offset; } break;
 	//}
 
-	box_x = x_pos + x_offset; 
+	box_x = x_pos + x_offset;
 	box_y = y_pos + y_offset;
 
 	ImGui::SetCursorPosX(x_pos);

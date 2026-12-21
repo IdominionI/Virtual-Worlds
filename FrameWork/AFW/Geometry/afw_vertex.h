@@ -17,7 +17,7 @@
 template<class V>
 class afw_vertices_base_class {
 public:
-    //using VertexType   = V;
+	//using VertexType   = V;
 
 	afw_vertices_base_class() {
 		draw_mode = draw_mode_enum::UFW_PRIMITIVE_TRIANGLES;
@@ -40,9 +40,9 @@ public:
 	draw_mode_enum get_draw_mode() { return draw_mode; }
 
 	void add_vertex(const V& v) {
-			vertices.push_back(v);
-			vertices_changed = true;
-			//bFacesDirty = true;
+		vertices.push_back(v);
+		vertices_changed = true;
+		//bFacesDirty = true;
 	}
 
 	void add_vertices(const std::vector<V>& verts) {
@@ -59,7 +59,7 @@ public:
 	/// \brief Add the vertices, normals, texture coordinates and indices of one mesh onto another mesh.
 	/// Everything from the referenced mesh is simply added at the end
 	/// of the current mesh's lists.
-	void append(const afw_vertices_base_class<V> &mesh) {
+	void append(const afw_vertices_base_class<V>& mesh) {
 		afw_index_type prevNum_vertices = static_cast<afw_index_type>(vertices.size());
 		if (mesh.get_number_of_vertices()) {
 			vertices.insert(vertices.end(), mesh.get_vertices().begin(), mesh.get_vertices().end());
@@ -101,10 +101,10 @@ public:
 		//bFacesDirty = true;
 	}
 
-	std::size_t get_number_of_vertices() {return vertices.size();}
-	V* get_vertices_data() { return vertices.data();}
+	size_t get_number_of_vertices() { return vertices.size(); }
+	V* get_vertices_data() { return vertices.data(); }
 	V get_vertex(afw_index_type i) { return vertices[i]; }
-	std::vector<V>& get_vertices() { return vertices;}
+	std::vector<V>& get_vertices() { return vertices; }
 
 	bool has_vertices() { return !vertices.empty(); }
 

@@ -3,7 +3,7 @@
 #include <iostream>
 
 //#include "../tinyFileDialog/tinyfiledialogs.h"
-#include <thirdparty/tinyFileDialog/tinyfiledialogs.h>
+#include <ThirdParty/tinyFileDialog/tinyfiledialogs.h>
 
 #include "afw_string_tools.h"
 /*

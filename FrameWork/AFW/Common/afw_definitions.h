@@ -14,6 +14,10 @@ typedef std::string string_type;
 #define INVALID_ID        -1
 #define NULL_CATEGORY_ID  UINT_MAX
 
+typedef std::vector<char> char_buffer_data_type;
+
+typedef unsigned int afw_index_type;
+
 enum class entity_object_type_enum { none, camera, light, object, node };
 
 #define ENTITY_TYPE_CAMERA      100
@@ -35,4 +39,3 @@ enum class draw_mode_enum {
 };
 
 typedef unsigned int afw_index_type;
-

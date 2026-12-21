@@ -4,9 +4,9 @@
 
 #include <GLFW/glfw3.h>
 
-#include <thirdparty/ImGUI/imgui_docking/imgui.h>
-#include <thirdparty/ImGUI/imgui_docking/backends/imgui_impl_glfw.h>
-#include <thirdparty/ImGUI/imgui_docking/backends/imgui_impl_opengl3.h>
+#include <ThirdParty/ImGUI/imgui_docking/imgui.h>
+#include <ThirdParty/ImGUI/imgui_docking/backends/imgui_impl_glfw.h>
+#include <ThirdParty/ImGUI/imgui_docking/backends/imgui_impl_opengl3.h>
 
 class ImGui_ui_context_class {
 public:
@@ -14,9 +14,9 @@ public:
     // Default user ImGiu rendering and docking settings
     int  open_gl_version_major = 4;
     int  open_gl_version_minor = 5;
-    bool ImGui_docking         = true;
+    bool ImGui_docking = true;
 
-    bool ImGui_init(GLFWwindow *GFLW_window) {
+    bool ImGui_init(GLFWwindow* GFLW_window) {
         if (GFLW_window == NULL) {
             std::cout << "GFLW_window == NULL, ImGui context not defined" << std::endl;
             return false;

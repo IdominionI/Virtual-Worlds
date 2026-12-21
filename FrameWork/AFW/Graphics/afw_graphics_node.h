@@ -22,7 +22,7 @@ enum class axis_enum { x_axis, y_axis, z_axis, world };
 
 class geometry_node_base_class;
 
-typedef std::pair<geometry_node_base_class *, int> node_association_data_type;
+typedef std::pair<geometry_node_base_class*, int> node_association_data_type;
 
 class afw_graphics_node_associations_class {
 public:
@@ -37,12 +37,12 @@ public:
 
 	std::vector<node_association_data_type> node_associations;
 
-	bool  add_node_association(geometry_node_base_class *entity, int association_type) {
+	bool  add_node_association(geometry_node_base_class* entity, int association_type) {
 		if (entity == NULL) return false;
 
 		node_association_data_type node_association;
 
-		node_association.first  = entity;
+		node_association.first = entity;
 		node_association.second = association_type;
 		//node_associations_struct_type node_association;
 		//node_association.association_type = association_type;
@@ -57,7 +57,7 @@ public:
 		node_associations.clear();
 	}
 
-	bool remove_all_node_associations_for_node(geometry_node_base_class *node) {
+	bool remove_all_node_associations_for_node(geometry_node_base_class* node) {
 		if (node == NULL) return false;
 		for (size_t i = node_associations.size() - 1; i >= 0; i--) {
 			if (node_associations[i].first == node) {
@@ -86,15 +86,15 @@ public:
 	std::string description = "";
 	bool        enabled = true;
 
-//*
-	/// \name Parent Node
-	/// \{
+	//*
+		/// \name Parent Node
+		/// \{
 
-	/// \brief Set parent for the node. The node will inherit transformations from parent.
-	///
-	/// \param parent Reference to the afw_graphics_node_base_class which becomes the parent node.
-	/// \param bMaintainGlobalTransform Boolean if maintain child's global
-	///        transformations (default = false). 
+		/// \brief Set parent for the node. The node will inherit transformations from parent.
+		///
+		/// \param parent Reference to the afw_graphics_node_base_class which becomes the parent node.
+		/// \param bMaintainGlobalTransform Boolean if maintain child's global
+		///        transformations (default = false). 
 	void setParent(afw_graphics_node_base_class& parent, bool bMaintainGlobalTransform = false);
 
 	/// \brief Remove parent node linking.

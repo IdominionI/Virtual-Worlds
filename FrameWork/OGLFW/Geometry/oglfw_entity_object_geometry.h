@@ -16,20 +16,21 @@ public:
 	oglfw_VBO_class		vertex_VBO; // Mandatory
 	oglfw_VAO_class		vertex_VAO; // Mandatory
 
-	oglfw_shader_class *shader = nullptr;
+	oglfw_shader_class* shader = nullptr;
 	//ofMaterial* material = nullptr;
 
-	bool         internal_shader   = false;
+	bool         internal_shader = false;
 	bool         internal_material = false;
 
-	bool        display_faces	  = true;
+	bool        display_faces = true;
 	bool        display_wireframe = false;
-	bool        display_normals   = false;
-	bool        display_vertices  = false;
+	bool        display_normals = false;
+	bool        display_vertices = false;
 
 	draw_mode_enum geometry_draw_mode = draw_mode_enum::UFW_UNDEFINED;
 
-	virtual bool initialise() {return false;}
+	//virtual bool initialise() { return false; }
+	virtual bool initialise_geometry_data() { return false; }
 
 	virtual bool load_geometry_data(const std::string& filepath, float x_off) { return false; }
 	virtual bool save_geometry_data(const std::string& filepath) { return false; }
@@ -37,7 +38,8 @@ public:
 	virtual bool add_geometry_data() { return false; }
 
 	virtual bool update_geometry() { return false; }
-	virtual bool update_uniforms() { return false; }
+	//virtual bool update_uniforms() { return false; }
+	virtual bool update_geometry_uniforms() { return false; }
 
 	virtual void render_geometry() {}
 
@@ -47,9 +49,9 @@ public:
 	//virtual void add_vertex() = 0; // !!!!!!!!!!!! If define this as a pure virtual function just causes too many problems
 
 	virtual void define_buffers() {};
-	virtual void delete_buffers() { };
+	virtual void delete_buffers() {};
 
-	bool has_internal_shader()   { return internal_shader; }
+	bool has_internal_shader() { return internal_shader; }
 	bool has_internal_material() { return internal_material; }
 
 	void set_geometry_draw_mode(draw_mode_enum draw_mode) { geometry_draw_mode = draw_mode; }
@@ -64,7 +66,7 @@ public:
 	}
 	// ------------- SHADER FUNCTIONS -----------------
 
-	oglfw_shader_class *create_shader() {
+	oglfw_shader_class* create_shader() {
 		shader = new oglfw_shader_class;
 		internal_shader = true;
 		return shader;
@@ -79,7 +81,7 @@ public:
 		internal_shader = false;
 	}
 
-	void define_geometry_shader(oglfw_shader_class *_shader) {
+	void define_geometry_shader(oglfw_shader_class* _shader) {
 		delete_shader();
 
 		shader = _shader;

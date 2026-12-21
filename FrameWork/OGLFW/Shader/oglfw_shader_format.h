@@ -13,19 +13,21 @@
 
 #include <iostream>// testing only : comment out when not using std::cout
 
-//#define GLEW_STATIC
-//#include <gl/glew.h>
+ //#define GLEW_STATIC
+ //#include <gl/glew.h>
 #include <glm/glm.hpp>
 
 #include "oglfw_shader_definitions.h"
 
-#include <Framework/AFW/Tools/afw_file_tools.h>
+#include <FrameWork/AFW/Tools/afw_file_tools.h>
 
 #include "oglfw_shader_parameters.h"
 //#include "shader_manager.h" // cannot include
 
 
 //enum class shader_type_enum { vertex, geometry, fragment, tesselation, compute };
+
+
 enum class shader_source_type_enum { pathname, code };
 
 struct uniform_struct_type {
@@ -45,17 +47,17 @@ struct shader_format_class {
 	string_type shader_name = "";				       // The name of the shader program
 	string_type shader_description = "";			   // A descripriton of the shader program
 
-	bool vertex_pathname_defined     = false;
-	bool geometry_pathname_defined   = false;
-	bool fragment_pathname_defined   = false;
+	bool vertex_pathname_defined = false;
+	bool geometry_pathname_defined = false;
+	bool fragment_pathname_defined = false;
 	bool tesslation_pathname_defined = false;
-	bool compute_pathname_defined    = false;
+	bool compute_pathname_defined = false;
 
-	bool vertex_source_code_defined     = false;
-	bool geometry_source_code_defined   = false;
-	bool fragment_source_code_defined   = false;
+	bool vertex_source_code_defined = false;
+	bool geometry_source_code_defined = false;
+	bool fragment_source_code_defined = false;
 	bool tesslation_source_code_defined = false;
-	bool compute_source_code_defined    = false;
+	bool compute_source_code_defined = false;
 
 	std::string vertex_shader_source_code = "";
 	std::filesystem::path glsl_vertex_shader_file_pathname = "";
@@ -75,21 +77,21 @@ struct shader_format_class {
 	std::string compute_shader_source_code = "";
 	std::filesystem::path compute_shader_file_pathname = "";
 
-	std::filesystem::path vertex_shader_file_pathname   = "";
-	std::filesystem::path geometry_shader_file_pathname = "";
-	std::filesystem::path fragment_shader_file_pathname = "";
+	std::filesystem::path vertex_shader_file_pathname = " ";
+	std::filesystem::path geometry_shader_file_pathname = " ";
+	std::filesystem::path fragment_shader_file_pathname = " ";
 	//???? are the following needed ???????
-	std::filesystem::path default_vertex_shader_file_pathname   = "";
-	std::filesystem::path default_geometry_shader_file_pathname = "";
-	std::filesystem::path default_fragment_shader_file_pathname = "";
+	std::filesystem::path default_vertex_shader_file_pathname = " ";
+	std::filesystem::path default_geometry_shader_file_pathname = " ";
+	std::filesystem::path default_fragment_shader_file_pathname = " ";
 
-	bool use_default_vertex_shader   = true;
+	bool use_default_vertex_shader = true;
 	bool use_default_geometry_shader = true;
-	bool use_default_point_shader    = true;
+	bool use_default_point_shader = true;
 	bool use_default_fragment_shader = true;
 
 	bool use_point_shader = true;
-	bool animate_shaders  = false;
+	bool animate_shaders = false;
 
 	int frame;
 
@@ -99,17 +101,17 @@ struct shader_format_class {
 		shader_program_id = 0;
 		entity_category_id = NULL_CATEGORY_ID;
 
-		vertex_pathname_defined     = false;
-		geometry_pathname_defined   = false;
-		fragment_pathname_defined   = false;
+		vertex_pathname_defined = false;
+		geometry_pathname_defined = false;
+		fragment_pathname_defined = false;
 		tesslation_pathname_defined = false;
-		compute_pathname_defined    = false;
+		compute_pathname_defined = false;
 
-		vertex_source_code_defined     = false;
-		geometry_source_code_defined   = false;
-		fragment_source_code_defined   = false;
+		vertex_source_code_defined = false;
+		geometry_source_code_defined = false;
+		fragment_source_code_defined = false;
 		tesslation_source_code_defined = false;
-		compute_source_code_defined    = false;
+		compute_source_code_defined = false;
 
 
 		vertex_shader_file_pathname.clear();
@@ -148,37 +150,37 @@ struct shader_format_class {
 		define_shader_source_pathname(shader_type, shader_source_pathname);
 
 		switch (shader_type) {
-			case shader_type_enum::vertex:   full_pathname = std::filesystem::absolute(glsl_vertex_shader_file_pathname).string();      break;
-			case shader_type_enum::geometry: full_pathname = std::filesystem::absolute(glsl_geometry_shader_file_pathname).string();    break;
-			case shader_type_enum::fragment: full_pathname = std::filesystem::absolute(glsl_fragment_shader_file_pathname).string();    break;
-//case shader_type_enum::tesselation : full_pathname = std::filesystem::absolute(glsl_tesselation_shader_file_pathname).string(); break;
-			case shader_type_enum::compute:  full_pathname = std::filesystem::absolute(compute_shader_file_pathname).string();          break;
+		case shader_type_enum::vertex:   full_pathname = std::filesystem::absolute(glsl_vertex_shader_file_pathname).string();      break;
+		case shader_type_enum::geometry: full_pathname = std::filesystem::absolute(glsl_geometry_shader_file_pathname).string();    break;
+		case shader_type_enum::fragment: full_pathname = std::filesystem::absolute(glsl_fragment_shader_file_pathname).string();    break;
+			//case shader_type_enum::tesselation : full_pathname = std::filesystem::absolute(glsl_tesselation_shader_file_pathname).string(); break;
+		case shader_type_enum::compute:  full_pathname = std::filesystem::absolute(compute_shader_file_pathname).string();          break;
 		}
 
-//		switch (shader_type) {
-//			case shader_type_enum::vertex:   full_pathname = glsl_vertex_shader_file_pathname.string();      break;
-//			case shader_type_enum::geometry: full_pathname = glsl_geometry_shader_file_pathname.string();    break;
-//			case shader_type_enum::fragment: full_pathname = glsl_fragment_shader_file_pathname.string();    break;
-////case shader_type_enum::tesselation : full_pathname = std::filesystem::absolute(glsl_tesselation_shader_file_pathname).string(); break;
-//			case shader_type_enum::compute:  full_pathname = compute_shader_file_pathname.string();          break;
-//		}
+		//		switch (shader_type) {
+		//			case shader_type_enum::vertex:   full_pathname = glsl_vertex_shader_file_pathname.string();      break;
+		//			case shader_type_enum::geometry: full_pathname = glsl_geometry_shader_file_pathname.string();    break;
+		//			case shader_type_enum::fragment: full_pathname = glsl_fragment_shader_file_pathname.string();    break;
+		////case shader_type_enum::tesselation : full_pathname = std::filesystem::absolute(glsl_tesselation_shader_file_pathname).string(); break;
+		//			case shader_type_enum::compute:  full_pathname = compute_shader_file_pathname.string();          break;
+		//		}
 
-//std::cout << "define_shader_to_compile 000 " << shader_source_pathname << " : " << full_pathname << std::endl;
+		//std::cout << "define_shader_to_compile 000 " << shader_source_pathname << " : " << full_pathname << std::endl;
 
 		std::string source_code = FW::filetools::read_all(full_pathname);
-//std::cout << "define_shader_to_compile 111 \n" << full_pathname << "|\n<";
-//std::cout << "define_shader_to_compile 111 \n" << full_pathname << "|\n<" << source_code << ">\n";
+		//std::cout << "define_shader_to_compile 111 \n" << full_pathname << "|\n<";
+		//std::cout << "define_shader_to_compile 111 \n" << full_pathname << "|\n<" << source_code << ">\n";
 		if (source_code.size() < 1) return false;
-//std::cout << "define_shader_to_compile 222 \n" ;
+		//std::cout << "define_shader_to_compile 222 \n" ;
 		define_shader_source_code(shader_type, source_code);
-//std::cout << "define_shader_to_compile 333 \n";
+		//std::cout << "define_shader_to_compile 333 \n";
 		return true;
 	}
 
 	shader_format_class& define_shader(shader_type_enum shader_type, shader_source_type_enum shader_source_type, std::string shader_source) {
 		switch (shader_source_type) {
-			case shader_source_type_enum::pathname: return define_shader_source_pathname(shader_type, shader_source); break;
-			case shader_source_type_enum::code: return define_shader_source_code(shader_type, shader_source);     break;
+		case shader_source_type_enum::pathname: return define_shader_source_pathname(shader_type, shader_source); break;
+		case shader_source_type_enum::code: return define_shader_source_code(shader_type, shader_source);     break;
 		}
 
 		return *this;
@@ -186,11 +188,11 @@ struct shader_format_class {
 
 	shader_format_class& define_shader_source_code(shader_type_enum shader_type, std::string shader_code) {
 		switch (shader_type) {
-			case shader_type_enum::vertex: vertex_shader_source_code = shader_code; vertex_source_code_defined = true; break;
-			case shader_type_enum::geometry: geometry_shader_source_code = shader_code; geometry_source_code_defined = true; break;
-			case shader_type_enum::fragment: fragment_shader_source_code = shader_code; fragment_source_code_defined = true; break;
+		case shader_type_enum::vertex: vertex_shader_source_code = shader_code; vertex_source_code_defined = true; break;
+		case shader_type_enum::geometry: geometry_shader_source_code = shader_code; geometry_source_code_defined = true; break;
+		case shader_type_enum::fragment: fragment_shader_source_code = shader_code; fragment_source_code_defined = true; break;
 			//case shader_type_enum::tesselation : tesselation_shader_source_code = shader_code; tesslation_source_code_defined = true; break;
-			case shader_type_enum::compute: compute_shader_source_code = shader_code; compute_source_code_defined = true; break;
+		case shader_type_enum::compute: compute_shader_source_code = shader_code; compute_source_code_defined = true; break;
 		}
 
 		return *this;
@@ -198,11 +200,11 @@ struct shader_format_class {
 
 	shader_format_class& define_shader_source_pathname(shader_type_enum shader_type, std::string shader_source_pathname) {
 		switch (shader_type) {
-			case shader_type_enum::vertex: glsl_vertex_shader_file_pathname = shader_source_pathname; vertex_pathname_defined = true; break;
-			case shader_type_enum::geometry: glsl_geometry_shader_file_pathname = shader_source_pathname; geometry_pathname_defined = true; break;
-			case shader_type_enum::fragment: glsl_fragment_shader_file_pathname = shader_source_pathname; fragment_pathname_defined = true; break;
+		case shader_type_enum::vertex: glsl_vertex_shader_file_pathname = shader_source_pathname; vertex_pathname_defined = true; break;
+		case shader_type_enum::geometry: glsl_geometry_shader_file_pathname = shader_source_pathname; geometry_pathname_defined = true; break;
+		case shader_type_enum::fragment: glsl_fragment_shader_file_pathname = shader_source_pathname; fragment_pathname_defined = true; break;
 			//case shader_type_enum::tesselation : tesselation_shader_file_pathname = shader_source_pathname; tesslation_pathname_defined = true; break;
-			case shader_type_enum::compute: compute_shader_file_pathname = shader_source_pathname; compute_pathname_defined = true; break;
+		case shader_type_enum::compute: compute_shader_file_pathname = shader_source_pathname; compute_pathname_defined = true; break;
 		}
 
 		return *this;

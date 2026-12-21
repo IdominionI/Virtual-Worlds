@@ -13,15 +13,24 @@
 
 #include "FrameWork/AFW/Common/afw_definitions.h"
 
-struct afw_node_properties_struct{
-	int         id = INVALID_ID;
-	std::string name = "";
-	std::string description = "";
+struct afw_entity_information_base_struct_type {
+	id_type      id = INVALID_ID;
+	std::string  name = "";
+	std::string  description = "";
+
+
+};
+
+//struct afw_node_properties_struct : public afw_entity_information_base_struct_type {
+struct afw_node_properties_struct {
+	//int         id = INVALID_ID;
+	//std::string name = "";
+	//std::string description = "";
 	bool        enabled = true;
 
-	glm::vec3 position    = { 0.0f,0.0f,0.0f };
-	glm::quat orientation = {0.0f,0.0f,0.0f,0.0f};
-	glm::vec3 scale       = { 1.0f,1.0f,1.0f };
+	glm::vec3 position = { 0.0f,0.0f,0.0f };
+	glm::quat orientation = { 0.0f,0.0f,0.0f,0.0f };
+	glm::vec3 scale = { 1.0f,1.0f,1.0f };
 
 	std::array<glm::vec3, 3> axis;
 
@@ -36,9 +45,9 @@ struct afw_node_properties_struct{
 	// #############################################
 
 	virtual void setPosition(const glm::vec3& p) { position = p; }
-	void setPosition(float px, float py, float pz) {setPosition({ px, py, pz });}
+	void setPosition(float px, float py, float pz) { setPosition({ px, py, pz }); }
 	//-------------------------
-	virtual void setOrientation(const glm::quat& q) {orientation = q;}
+	virtual void setOrientation(const glm::quat& q) { orientation = q; }
 	void setOrientation(const glm::vec3& eulerAngles) {
 		glm::quat q(glm::radians(eulerAngles));
 		setOrientation(q);
@@ -48,21 +57,21 @@ struct afw_node_properties_struct{
 	}
 	// -------------------------------------------
 	virtual void setScale(const glm::vec3& s) { scale = s; }
-	void setScale(float s) {setScale(s, s, s);}
-	void setScale(float sx, float sy, float sz) {setScale({ sx, sy, sz });}
+	void setScale(float s) { setScale(s, s, s); }
+	void setScale(float sx, float sy, float sz) { setScale({ sx, sy, sz }); }
 
 	//===============================================
 
-	glm::vec3 getPosition() const {	return position;}
+	glm::vec3 getPosition() const { return position; }
 
-	float getPitchDeg() const {	return getOrientationEulerDeg().x;}
-	float getHeadingDeg() const {return getOrientationEulerDeg().y;}
-	float getRollDeg() const {return getOrientationEulerDeg().z;}
+	float getPitchDeg() const { return getOrientationEulerDeg().x; }
+	float getHeadingDeg() const { return getOrientationEulerDeg().y; }
+	float getRollDeg() const { return getOrientationEulerDeg().z; }
 	//----------------------------------------
-	
-	float getPitchRad() const {	return getOrientationEulerRad().x;}
-	float getHeadingRad() const {return getOrientationEulerRad().y;	}
-	float getRollRad() const {return getOrientationEulerRad().z;}
+
+	float getPitchRad() const { return getOrientationEulerRad().x; }
+	float getHeadingRad() const { return getOrientationEulerRad().y; }
+	float getRollRad() const { return getOrientationEulerRad().z; }
 	//----------------------------------------
 	glm::vec3 getScale() const {
 		return scale;
@@ -89,24 +98,24 @@ struct afw_node_properties_struct{
 	// ===========================================
 	//----------------------------------------
 	virtual void move(const glm::vec3& offset) { position += offset; }
-	void move(float x, float y, float z) {move({ x, y, z });}
+	void move(float x, float y, float z) { move({ x, y, z }); }
 
-	void truck(float amount) {move(getXAxis() * amount);}
-	void boom(float amount) {move(getYAxis() * amount);}
-	void dolly(float amount) {move(getZAxis() * amount);}
+	void truck(float amount) { move(getXAxis() * amount); }
+	void boom(float amount) { move(getYAxis() * amount); }
+	void dolly(float amount) { move(getZAxis() * amount); }
 	//---------------------------------------------------
-	void tiltDeg(float degrees) {rotateDeg(degrees, getXAxis());}
-	void panDeg(float degrees) {rotateDeg(degrees, getYAxis());	}
-	void rollDeg(float degrees) {rotateDeg(degrees, getZAxis());}
-	
-	void tiltRad(float radians) {rotateRad(radians, getXAxis());}
-	void panRad(float radians) {rotateRad(radians, getYAxis());}
-	void rollRad(float radians) {rotateRad(radians, getZAxis());}
+	void tiltDeg(float degrees) { rotateDeg(degrees, getXAxis()); }
+	void panDeg(float degrees) { rotateDeg(degrees, getYAxis()); }
+	void rollDeg(float degrees) { rotateDeg(degrees, getZAxis()); }
+
+	void tiltRad(float radians) { rotateRad(radians, getXAxis()); }
+	void panRad(float radians) { rotateRad(radians, getYAxis()); }
+	void rollRad(float radians) { rotateRad(radians, getZAxis()); }
 
 	//----------------------------------------
-	virtual void rotate(const glm::quat& q) {orientation = q * (const glm::quat&)orientation;}
-	void rotateDeg(float degrees, const glm::vec3& v) {	rotate(glm::angleAxis(glm::radians(degrees), v));}
-	void rotateRad(float radians, const glm::vec3& v) {	rotate(glm::angleAxis(radians, v));}
+	virtual void rotate(const glm::quat& q) { orientation = q * (const glm::quat&)orientation; }
+	void rotateDeg(float degrees, const glm::vec3& v) { rotate(glm::angleAxis(glm::radians(degrees), v)); }
+	void rotateRad(float radians, const glm::vec3& v) { rotate(glm::angleAxis(radians, v)); }
 	void rotateDeg(float degrees, float vx, float vy, float vz) {
 		rotate(glm::angleAxis(glm::radians(degrees), glm::vec3(vx, vy, vz)));
 	}
@@ -139,14 +148,14 @@ public:
 		// orientation not being initialised and updated in a derived class
 		// even if position and orientation are initialised in the derived class
 		// Weired !!!!
-		glm::vec3 position    = { 0.0f,0.0f,0.0f };
+		glm::vec3 position = { 0.0f,0.0f,0.0f };
 		set_orientation(0.0f, 0.0f, 0.0f);
-		glm::vec3 scale       = { 1.0f,1.0f,1.0f };
+		glm::vec3 scale = { 1.0f,1.0f,1.0f };
 	};
 	~afw_node_base_class() {};
 
-	afw_node_base_class *parent = nullptr;
-	std::vector<afw_node_base_class *> children;
+	afw_node_base_class* parent = nullptr;
+	std::vector<afw_node_base_class*> children;
 
 	glm::mat4 localTransformMatrix = {};
 
@@ -196,10 +205,10 @@ public:
 	}
 
 	//----------------------------------------
-	afw_node_base_class* getParent() const {return parent;}
+	afw_node_base_class* getParent() const { return parent; }
 
 	void setPosition(const glm::vec3& p) override {
-		position = p; 
+		position = p;
 		createMatrix();
 	}
 
@@ -209,21 +218,21 @@ public:
 	}
 
 	void setScale(const glm::vec3& s) override {
-		scale = s; 
+		scale = s;
 		createMatrix();
 	}
 
-	void move (const glm::vec3& offset)  override { 
+	void move(const glm::vec3& offset)  override {
 		position += offset;
 		createMatrix();
-//printf("afw_node_base_class:: move :: %f : %f : %f \n", position.x, position.y, position.z);
+		//printf("afw_node_base_class:: move :: %f : %f : %f \n", position.x, position.y, position.z);
 	}
 
 	void rotate(const glm::quat& q) override {
 		orientation = q * (const glm::quat&)orientation;
 		createMatrix();
 		glm::vec3 ea = getOrientationEulerRad();
-//printf("afw_node_base_class:: rotate :: %f : %f : %f \n", glm::degrees(ea.x), glm::degrees(ea.y), glm::degrees(ea.z));
+		//printf("afw_node_base_class:: rotate :: %f : %f : %f \n", glm::degrees(ea.x), glm::degrees(ea.y), glm::degrees(ea.z));
 	}
 
 	// ===============================================================
@@ -287,10 +296,10 @@ public:
 	glm::mat4 getGlobalTransformMatrix() const {
 		if (parent) {
 			return parent->getGlobalTransformMatrix() * getLocalTransformMatrix();
-//printf("afw_node_base_class::getGlobalTransformMatrix: parent \n");
+			//printf("afw_node_base_class::getGlobalTransformMatrix: parent \n");
 		}
 		else {
-//printf("afw_node_base_class::getGlobalTransformMatrix: !parent \n");
+			//printf("afw_node_base_class::getGlobalTransformMatrix: !parent \n");
 			return getLocalTransformMatrix();
 		}
 	}

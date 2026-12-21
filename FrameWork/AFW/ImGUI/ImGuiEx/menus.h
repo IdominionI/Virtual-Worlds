@@ -9,10 +9,10 @@
 #include <imgui_internal.h>
 
 //#include <Universal_FW/Kernal/id_key_manager.h>
-#include <Framework/AFW/Tools/afw_id_key_manager.h>
+#include <FrameWork/AFW/Tools/afw_id_key_manager.h>
 
-enum class menu_item_type_enum { label,item, option, seperator, parent };
-enum class menu_type_enum { main, popup, menu  };
+enum class menu_item_type_enum { label, item, option, seperator, parent };
+enum class menu_type_enum { main, popup, menu };
 
 class imgui_menu_basis_class {
 public:
@@ -29,7 +29,7 @@ public:
 	virtual void imgui_menu(std::string label = "menu", bool enabled = true) {
 		if (ImGui::BeginMenu(label.c_str(), enabled)) {
 			{
-				if (ImGui::MenuItem("menu_item00")) { }
+				if (ImGui::MenuItem("menu_item00")) {}
 
 				ImGui::EndMenu();
 			}
@@ -58,7 +58,7 @@ public:
 	// Menu functions to go here or are included from a seperate 
 	// class or header file with functions defined
 	// *********************
-	
+
 
 private:
 
@@ -67,10 +67,10 @@ private:
 
 class imgui_menu_manager_class {
 public:
-	~imgui_menu_manager_class(){
+	~imgui_menu_manager_class() {
 		menus.clear();
 	}
-	
+
 	std::list <imgui_menu_basis_class > menus;
 
 
@@ -91,7 +91,7 @@ public:
 		menus.push_back(menu);
 	}
 
-	imgui_menu_basis_class *get_menu(std::string menu_name) {
+	imgui_menu_basis_class* get_menu(std::string menu_name) {
 		for (imgui_menu_basis_class menu : menus) {
 			if (menu.menu_name == menu_name) return &menu;
 		}
@@ -99,7 +99,7 @@ public:
 		return NULL;
 	}
 
-	imgui_menu_basis_class *get_menu(unsigned int menu_id) {
+	imgui_menu_basis_class* get_menu(unsigned int menu_id) {
 		for (imgui_menu_basis_class menu : menus) {
 			if (menu.menu_id == menu_id) return &menu;
 		}

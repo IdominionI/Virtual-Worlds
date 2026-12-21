@@ -611,7 +611,7 @@ void afw_graphics_node_base_class::orbitDeg(float longitude, float latitude, flo
 		* glm::angleAxis(glm::radians(latitude), glm::vec3(1, 0, 0));
 
 	//glm::vec4 p{ 0.f, 0.f, 1.f, 0.f };	   // p is a direction, not a position, so .w == 0
-	glm::vec3 p{ 0.f, 0.f, 1.f};	   // p is a direction, not a position, so .w == 0
+	glm::vec3 p{ 0.f, 0.f, 1.f };	   // p is a direction, not a position, so .w == 0
 
 	p = q * p;							   // rotate p on unit sphere based on quaternion
 	p = p * radius;						   // scale p by radius from its position on unit sphere
@@ -707,7 +707,7 @@ void afw_graphics_node_base_class::createMatrix() {
 	localTransformMatrix = glm::translate(glm::mat4(1.0), position);
 	localTransformMatrix = localTransformMatrix * glm::toMat4((const glm::quat&)orientation);
 	//localTransformMatrix = glm::scale(localTransformMatrix, toGlm(scale));
-	localTransformMatrix = glm::scale(localTransformMatrix,scale);
+	localTransformMatrix = glm::scale(localTransformMatrix, scale);
 
 	updateAxis();
 }

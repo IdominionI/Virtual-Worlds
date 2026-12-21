@@ -3,7 +3,7 @@
 #include <FrameWork/AFW/Geometry/afw_entity_object_geometry_base.h>
 #include <FrameWork/OGLFW/Geometry/oglfw_entity_object_geometry.h>
 
-#include <FrameWork/AFW/GL/afw_material.h>
+//#include <FrameWork/AFW/GL/afw_material.h>
 
 /*
                 POINT CLOUD GEOMETRY CLASS
@@ -33,9 +33,9 @@ public:
     virtual ~point_cloud3D_class() {}
 
     std::vector<float> values;// +++
-    ofMaterialSettings material_settings;
+    //ofMaterialSettings material_settings;
 
-    bool initialise() override {
+    bool initialise_geometry_data() override {
         geometry_type = geometry_type_enum::points;
         generate_test_data();
         set_geometry_draw_mode(draw_mode_enum::UFW_PRIMITIVE_POINTS);// is this needed ????
@@ -74,10 +74,10 @@ public:
             for (float j = -100.0f; j < 100.0f; j += 10.0f) {
                 for (float k = -100.0f; k < 100.0f; k += 10.0f) {
                     vertex = { i * scale,j * scale,k * scale };
-                    //normal = { 0.0,0.0,0.0 };
+    //normal = { 0.0,0.0,0.0 };
 
                     VBC::add_vertex(vertex);
-                    //add_normal(normal);
+    //add_normal(normal);
                     values.push_back(att_test);
                 }
             }
@@ -116,27 +116,28 @@ public:
         return true;
     }
 
-    bool update_uniforms() override {
+    bool update_geometry_uniforms() override {
         update_material();
         return true;
     }
 
     void update_material() {
-        //shader->setUniform4fv("mat_ambient", &material_settings.ambient.r);
-        //shader->setUniform4fv("mat_diffuse", &material_settings.diffuse.r);
-        //shader->setUniform4fv("mat_specular", &material_settings.specular.r);
-        //shader->setUniform1f("mat_shininess", material_settings.shininess);
+        //shader->set_vec4(shader->program, material_settings.ambient, "mat_ambient");
+        //shader->set_vec4(shader->program, material_settings.diffuse, "mat_diffuse");
+        //shader->set_vec4(shader->program, material_settings.specular, "mat_specular");
+        //shader->set_f1(shader->program, material_settings.shininess, "mat_shininess");
 
-        shader->set_vec4(shader->program, material_settings.ambient,"mat_ambient");
-        shader->set_vec4(shader->program, material_settings.diffuse,"mat_diffuse");
-        shader->set_vec4(shader->program, material_settings.specular,"mat_specular");
-        shader->set_f1(shader->program, material_settings.shininess, "mat_shininess");
+        shader->set_vec4(shader->program, { 0.8f, 0.8f, 0.8f, 1.0f }, "mat_ambient");
+        shader->set_vec4(shader->program, { 0.2f, 0.2f, 0.2f, 1.0f }, "mat_diffuse");
+        shader->set_vec4(shader->program, { 0.0f, 0.0f, 0.0f, 1.0f }, "mat_specular");
+        shader->set_f1(shader->program, 0.2f, "mat_shininess");
+
     }
 
     void render_geometry() override {
         if (shader) {
-            update_uniforms();
-            
+            update_geometry_uniforms();
+
             shader->bind();
             vertex_VAO.Bind();
 
@@ -189,7 +190,7 @@ private:
 
         ///Populate VBO with data
         //vertex_VBO.define_VBO_data(GL_ARRAY_BUFFER, get_vertices());
-        
+
         ///Populate EBO with data
         //EBO.define_EBO_data(indices.get_indices());
     }
@@ -198,7 +199,7 @@ private:
         //Set the info of how the VBO must be read
 
         GLuint position_location = shader->getAttributeLocation("position");
-        GLuint values_location   = shader->getAttributeLocation("voxel_values");
+        GLuint values_location = shader->getAttributeLocation("voxel_values");
 
         if (position_location < 0) {
             printf("Vertex point size shader input location of position could note be found.\n");
@@ -217,7 +218,7 @@ private:
 
         // point values attribute
         // Alternative is to comment out references to vertex point size if not in use and set ofs1 to zero
-        ofs1 = unsigned long(vertices.size() * sizeof(float));
+        ofs1 = (unsigned long)(vertices.size() * sizeof(float));
         vertex_VAO.SetFloat(values_location, sizeof(float), (const GLvoid*)(ofs1));// vertex Layout location 1
         //vertex_VAO.SetFloat(values_location, sizeof(float), &ofs1);// vertex Layout location 1 // looks  like this works same as above line of code without warnings
 
@@ -225,7 +226,7 @@ private:
         ///Set the info of how the VBO must be read
         /// position attribute
        // vertex_VAO.SetVec3(0, sizeof(point_cloud_vertex_data_type), 0);
-        
+
         //ertex_VAO.SetVec3(0, sizeof(point_cloud_vertex_data_type), reinterpret_cast<void*>(offsetof(point_cloud_vertex_data_type, position)));
         /// texture attribute
         //vertex_VAO.SetVec2(1, sizeof(point_cloud_vertex_data_type), reinterpret_cast<void*>(offsetof(Vertex, texture_coordinates)));

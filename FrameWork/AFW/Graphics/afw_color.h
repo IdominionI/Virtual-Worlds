@@ -22,7 +22,7 @@ public:
 		if (g > 255) g = 255;
 		if (b > 255) b = 255;
 		if (a > 255) a = 255;
-		
+
 		colorf = { float(r) / 255.0f,float(g) / 255.0f, float(b) / 255.0f, float(a) / 255.0f };
 		return colorf;
 	}

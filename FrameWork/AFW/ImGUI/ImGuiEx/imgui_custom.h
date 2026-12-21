@@ -1,5 +1,7 @@
 #pragma once
 
+#include "imgui.h"
+
 //#include "imgui_custom_definitions.h"
 //#include "IconsFontAwesome.h"
 
@@ -31,15 +33,7 @@ struct Input_Filters
             return 0;
         return 1;
     }
-
-    static int number(ImGuiInputTextCallbackData* data)
-    {
-        if (data->EventChar < 256 && strchr("0123456789.-e^", (char)data->EventChar))
-            return 0;
-        return 1;
-    }
 };
-
 
 /*
     function to customise the apperance of the ImGui interface
@@ -131,7 +125,7 @@ void tron_style() {
 }
 */
 /*
-      float       Alpha;                      // Global alpha applies to everything in Dear ImGui.
+      float       Alpha;      // Global alpha applies to everything in Dear ImGui.
       float       DisabledAlpha;              // Additional alpha multiplier applied by BeginDisabled(). Multiply over current value of Alpha.
       ImVec2      WindowPadding;              // Padding within a window.
       float       WindowRounding;             // Radius of window corners rounding. Set to 0.0f to have rectangular windows. Large values tend to lead to variety of artifacts and are not recommended.
@@ -146,18 +140,18 @@ void tron_style() {
       ImVec2      FramePadding;               // Padding within a framed rectangle (used by most widgets).
       float       FrameRounding;              // Radius of frame corners rounding. Set to 0.0f to have rectangular frame (used by most widgets).
       float       FrameBorderSize;            // Thickness of border around frames. Generally set to 0.0f or 1.0f. (Other values are not well tested and more CPU/GPU costly).
-      ImVec2      ItemSpacing;                // Horizontal and vertical spacing between widgets/lines.
+      ImVec2      ItemSpacing;// Horizontal and vertical spacing between widgets/lines.
       ImVec2      ItemInnerSpacing;           // Horizontal and vertical spacing between within elements of a composed widget (e.g. a slider and its label).
-      ImVec2      CellPadding;                // Padding within a table cell
+      ImVec2      CellPadding;// Padding within a table cell
       ImVec2      TouchExtraPadding;          // Expand reactive bounding box for touch-based system where touch position is not accurate enough. Unfortunately we don't sort widgets so priority on overlap will always be given to the first widget. So don't grow this too much!
       float       IndentSpacing;              // Horizontal indentation when e.g. entering a tree node. Generally == (FontSize + FramePadding.x*2).
       float       ColumnsMinSpacing;          // Minimum horizontal spacing between two columns. Preferably > (FramePadding.x + 1).
       float       ScrollbarSize;              // Width of the vertical scrollbar, Height of the horizontal scrollbar.
       float       ScrollbarRounding;          // Radius of grab corners for scrollbar.
-      float       GrabMinSize;                // Minimum width/height of a grab box for slider/scrollbar.
+      float       GrabMinSize;// Minimum width/height of a grab box for slider/scrollbar.
       float       GrabRounding;               // Radius of grabs corners rounding. Set to 0.0f to have rectangular slider grabs.
       float       LogSliderDeadzone;          // The size in pixels of the dead-zone around zero on logarithmic sliders that cross zero.
-      float       TabRounding;                // Radius of upper corners of a tab. Set to 0.0f to have rectangular tabs.
+      float       TabRounding;// Radius of upper corners of a tab. Set to 0.0f to have rectangular tabs.
       float       TabBorderSize;              // Thickness of border around tabs.
       float       TabMinWidthForCloseButton;  // Minimum width for close button to appears on an unselected tab when hovered. Set to 0.0f to always show when hovering, set to FLT_MAX to never show close button unless selected.
       ImGuiDir    ColorButtonPosition;        // Side of the color button in the ColorEdit4 widget (left/right). Defaults to ImGuiDir_Right.

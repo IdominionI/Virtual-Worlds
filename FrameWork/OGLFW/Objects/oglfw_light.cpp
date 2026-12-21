@@ -1,6 +1,6 @@
 /*
  *  ofLight.cpp
- *  openFrameworksLib
+ *  openFrameWorksLib
  *
  *  Created by Memo Akten on 14/01/2011.
  *  Copyright 2011 MSA Visuals Ltd. All rights reserved.
@@ -12,11 +12,11 @@
 
 #include <FrameWork/AFW/Application/afw_global.h>
 
-//#include "of3dUtils.h"
-//#include "ofGLBaseTypes.h"
-//#include "ofGLUtils.h"
-//#include "ofConstants.h"
-//#include "ofColor.h"
+ //#include "of3dUtils.h"
+ //#include "ofGLBaseTypes.h"
+ //#include "ofGLUtils.h"
+ //#include "ofConstants.h"
+ //#include "ofColor.h"
 
 
 #include <glm/gtc/quaternion.hpp>
@@ -77,8 +77,8 @@ const float_color& ofGetGlobalAmbientColor() {
 ofLight::Data::Data() {
 	glIndex = -1;
 	isEnabled = false;
-	attenuation_constant  = 0.000001f;
-	attenuation_linear    = 0.000001f;
+	attenuation_constant = 0.000001f;
+	attenuation_linear = 0.000001f;
 	attenuation_quadratic = 0.000001f;
 	spotCutOff = 45.0f;
 	exponent = 16.0f;
@@ -230,7 +230,7 @@ void ofLight::setSpotlightCutOff(float spotCutOff) {
 float ofLight::getSpotlightCutOff() const {
 	if (!getIsSpotlight()) {
 		//ofLogWarning("ofLight") << "getSpotlightCutOff(): light " << data->glIndex << " is not a spot light";
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "oglfw_ight : getSpotlightCutOff(): light " + std::to_string(data->glIndex) + " is not a spot light");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "oglfw_ight : getSpotlightCutOff(): light " + std::to_string(data->glIndex) + " is not a spot light");
 	}
 	return data->spotCutOff;
 }
@@ -248,7 +248,7 @@ void ofLight::setSpotConcentration(float exponent) {
 float ofLight::getSpotConcentration() const {
 	if (!getIsSpotlight()) {
 		//ofLogWarning("ofLight") << "getSpotConcentration(): light " << data->glIndex << " is not a spot light";
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "oglfw_ight : getSpotConcentration(): light " + std::to_string(data->glIndex) + " is not a spot light");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "oglfw_ight : getSpotConcentration(): light " + std::to_string(data->glIndex) + " is not a spot light");
 
 	}
 	return data->exponent;

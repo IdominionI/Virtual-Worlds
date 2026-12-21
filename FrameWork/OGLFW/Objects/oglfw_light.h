@@ -65,6 +65,8 @@ public:
 
 	int getLightID() const;
 
+
+
 	//bool shouldRenderShadowDepthPass();
 	//int getNumShadowDepthPasses();
 	//bool beginShadowDepthPass();
@@ -100,6 +102,11 @@ public:
 		float height;
 		glm::vec3 up;
 		glm::vec3 right;
+
+		// VWCUSTOM ADDED BEGIN +++++++++++++++++++++++++++
+		float intensity; // Brightness of light source : Why is this missing in ofLight
+		// ADDED END +++++++++++++++++++++++++++++++++++++++++++
+
 		/// weak link back to renderer for which this light was created/setup
 		//std::weak_ptr<ofBaseGLRenderer> rendererP;
 	};
@@ -116,7 +123,13 @@ public:
 	// SUBSTITUTED END ###########################################
 	// VWCUSTOM ADDED BEGIN +++++++++++++++++++++++++++
 
-	float intensity; // Brightness of light source Why is this missing in ofLight
+	//float intensity; // Brightness of light source : Why is this missing in ofLight : Move to data
+
+	void set_light_intensity(float intensity_of_light) { data->intensity = intensity_of_light; }
+	float get_light_intensity() { return  data->intensity; }
+
+	void set_light_direction(glm::vec3 direction_of_light) { data->direction = direction_of_light; }
+	glm::vec3 get_light_direction() { return  data->direction; }
 
 	// to do or to have performed in vw_scene_lights_class
 	// dependent upon type of light
@@ -138,7 +151,7 @@ protected:
 
 private:
 	//void customDraw(const ofBaseRenderer* renderer) const;
-	Data *data;
+	Data* data;
 	//std::shared_ptr<Data> data;
 	// update opengl light 
 	// this method overrides ofNode to catch the changes and update glLightv(GL_POSITION)

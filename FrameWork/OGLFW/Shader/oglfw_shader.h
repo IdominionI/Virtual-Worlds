@@ -3,7 +3,7 @@
 #include <glm/gtc/type_ptr.hpp>
 
 //#include "oglfw_shader_format.h"
-#include "oglfw_Shader_preprocessor.h"
+#include "oglfw_shader_preprocessor.h"
 
 #include "oglfw_shader_base.h"
 /*
@@ -24,7 +24,7 @@
 
 // modified Shader class to link to ofShader class
 //class shader_class : public ofShader {
-class oglfw_shader_class  : public oglfw_shader_base_class {
+class oglfw_shader_class : public oglfw_shader_base_class {
 public:
 	//oglfw_shader_class() = default;
 	oglfw_shader_class() {}
@@ -34,7 +34,7 @@ public:
 		return compile_log;
 	}
 
-		// #############################################################################################
+	// #############################################################################################
 
 	bool use_preprocessor = true;
 	std::string error_log = "";
@@ -42,17 +42,17 @@ public:
 
 	// Load a vertex and a fragment shader from file
 	GLuint create_glsl_shader_program(std::string vertex_shader_file,
-									  std::string geometry_shader_file,
-									  std::string fragment_shader_file) {
+		std::string geometry_shader_file,
+		std::string fragment_shader_file) {
 
 		bool have_geometry_shader = false;
 		compile_log = "";
 		program = 0;
 		shader_compile_successful = 0;
 
-//printf("create_shader_program :Vertex glsl file %s\n", vertex_shader_file.c_str());
-//printf("create_shader_program :Geometry glsl file %s\n", geometry_shader_file.c_str());
-//printf("create_shader_program :Fragment glsl file %s\n", fragment_shader_file.c_str());
+		//printf("create_shader_program :Vertex glsl file %s\n", vertex_shader_file.c_str());
+		//printf("create_shader_program :Geometry glsl file %s\n", geometry_shader_file.c_str());
+		//printf("create_shader_program :Fragment glsl file %s\n", fragment_shader_file.c_str());
 
 		if (vertex_shader_file.empty() == true) {
 			compile_log = "Compile error in Vertex shader : No vertex file defined to compile \n";
@@ -66,15 +66,15 @@ public:
 		//printf("\n create_shader_program vshader id 00000 :  \n");
 		if (geometry_shader_file.empty() == false) have_geometry_shader = true;
 
-//	mGlsl = gl::GlslProg::create(gl::GlslProg::Format().vertex(loadAsset("Shaders/Default/Voxel/default_gen_TRD_VS.glsl"))
-		//.fragment(loadAsset("shaders/basic.frag"))
-//		.geometry(loadAsset("Shaders/Default/Voxel/default_gen_TRD_PGS.glsl"))
-//		.fragment(loadAsset("Shaders/Default/Voxel/default_gen_TRD_FS.glsl")));
+		//	mGlsl = gl::GlslProg::create(gl::GlslProg::Format().vertex(loadAsset("Shaders/Default/Voxel/default_gen_TRD_VS.glsl"))
+				//.fragment(loadAsset("shaders/basic.frag"))
+		//		.geometry(loadAsset("Shaders/Default/Voxel/default_gen_TRD_PGS.glsl"))
+		//		.fragment(loadAsset("Shaders/Default/Voxel/default_gen_TRD_FS.glsl")));
 
-//DataSourceRef		loadAsset( const fs::path &relativePath )					{ return Platform::get()->loadAsset( relativePath ); }
+		//DataSourceRef		loadAsset( const fs::path &relativePath )					{ return Platform::get()->loadAsset( relativePath ); }
 
 		shader_format_class  shader_program_format;
-//printf("create_shader_program ==>> vshader id 11111 :  \n");
+		//printf("create_shader_program ==>> vshader id 11111 :  \n");
 		if (!shader_program_format.define_shader_to_compile(shader_type_enum::vertex, vertex_shader_file)) {
 			return shader_compile_successful;
 		}
@@ -89,23 +89,23 @@ public:
 			return shader_compile_successful;
 		}
 
-//printf("create_shader_program vshader id 222222 :  \n");
+		//printf("create_shader_program vshader id 222222 :  \n");
 		shader_compile_successful = create_glsl_program(shader_program_format);
 
-//printf("create_shader_program vshader id 222A : \n");
-//printf("create_shader_program vshader id 222B : %i \n", shader_compile_successful);
+		//printf("create_shader_program vshader id 222A : \n");
+		//printf("create_shader_program vshader id 222B : %i \n", shader_compile_successful);
 
 		if (shader_compile_successful <= 0) {
 			compile_log = error_log;
 			program = 0;
-//printf("create_shader_program vshader id 3333 : %s \n ", error_log.c_str());
+			//printf("create_shader_program vshader id 3333 : %s \n ", error_log.c_str());
 		}
 		else {
-//printf("create_shader_program vshader id 4444 : %s \n ", error_log.c_str());
+			//printf("create_shader_program vshader id 4444 : %s \n ", error_log.c_str());
 			program = shader_compile_successful;
 		}
 
-//printf("Definitely USED create_glsl_shader_program !!!!!\n ");
+		//printf("Definitely USED create_glsl_shader_program !!!!!\n ");
 		return program;
 	}
 
@@ -116,9 +116,9 @@ public:
 		program = 0;
 		shader_compile_successful = 0;
 
-//std::cout << "create_shader_program :Vertex glsl file " << shader_program_format.glsl_vertex_shader_file_pathname << std::endl;
-//std::cout << "create_shader_program :Geometry glsl file " << shader_program_format.glsl_geometry_shader_file_pathname << std::endl;
-//std::cout << "create_shader_program :Fragment glsl file " << shader_program_format.glsl_fragment_shader_file_pathname << std::endl;
+		//std::cout << "create_shader_program :Vertex glsl file " << shader_program_format.glsl_vertex_shader_file_pathname << std::endl;
+		//std::cout << "create_shader_program :Geometry glsl file " << shader_program_format.glsl_geometry_shader_file_pathname << std::endl;
+		//std::cout << "create_shader_program :Fragment glsl file " << shader_program_format.glsl_fragment_shader_file_pathname << std::endl;
 
 
 		if (shader_program_format.glsl_vertex_shader_file_pathname == "") {
@@ -130,7 +130,7 @@ public:
 			compile_log = "Compile error in Fragment shader : No fragment file defined to compile \n";
 			return program;
 		}
-//std::cout << "create_shader_program vshader id 00000 :  \n";
+		//std::cout << "create_shader_program vshader id 00000 :  \n";
 		if (shader_program_format.glsl_geometry_shader_file_pathname != "") have_geometry_shader = true;
 
 		//	mGlsl = gl::GlslProg::create(gl::GlslProg::Format().vertex(loadAsset("Shaders/Default/Voxel/default_gen_TRD_VS.glsl"))
@@ -144,23 +144,23 @@ public:
 		if (!shader_program_format.define_shader_to_compile(shader_type_enum::vertex, shader_program_format.glsl_vertex_shader_file_pathname.string())) {
 			return shader_compile_successful;
 		}
-//std::cout << "create_shader_program vshader id 111111A :  \n";
+		//std::cout << "create_shader_program vshader id 111111A :  \n";
 		if (have_geometry_shader) {
 			if (!shader_program_format.define_shader_to_compile(shader_type_enum::geometry, shader_program_format.glsl_geometry_shader_file_pathname.string())) {
 				return shader_compile_successful;
 			}
 		}
-//std::cout << "create_shader_program vshader id 111111B :  \n";
+		//std::cout << "create_shader_program vshader id 111111B :  \n";
 		if (!shader_program_format.define_shader_to_compile(shader_type_enum::fragment, shader_program_format.glsl_fragment_shader_file_pathname.string())) {
 			return shader_compile_successful;
 		}
 
-//std::cout << "create_shader_program vshader id 2222222 :  \n";
-		//shader_compile_successful = create_glsl_program(shader_program_format);
+		//std::cout << "create_shader_program vshader id 2222222 :  \n";
+				//shader_compile_successful = create_glsl_program(shader_program_format);
 		shader_compile_successful = create_glsl_program(shader_program_format);
 
-//std::cout << "create_shader_program vshader id 2222222AA :  \n";
-//printf("create_shader_program vshader id 222B : %i \n", shader_compile_successful);
+		//std::cout << "create_shader_program vshader id 2222222AA :  \n";
+		//printf("create_shader_program vshader id 222B : %i \n", shader_compile_successful);
 
 		if (shader_compile_successful <= 0) {
 			compile_log = error_log;
@@ -195,8 +195,8 @@ public:
 
 		program = glCreateProgram();
 		mHandle = program; // Delete mHandle when not needed !!!!
-//std::cout << "create_glsl_program 00000 :  \n";
-		//checkAndCreateProgram();// ofShader code that replaces above commented out lines
+		//std::cout << "create_glsl_program 00000 :  \n";
+				//checkAndCreateProgram();// ofShader code that replaces above commented out lines
 
 		GLuint vertex_handle = loadShader(shader_program_format, shader_program_format.vertex_shader_source_code, shader_program_format.glsl_vertex_shader_file_pathname, GL_VERTEX_SHADER);
 		if (vertex_handle <= 0) return 0;
@@ -213,8 +213,8 @@ public:
 		// Other shader types tesselation and compute to go here ?????
 
 		glLinkProgram(program);
-//std::cout << "create_glsl_program 111111 :  \n";
-		//linkProgram();// ofShader code that replaces above commented out line
+		//std::cout << "create_glsl_program 111111 :  \n";
+				//linkProgram();// ofShader code that replaces above commented out line
 		glValidateProgram(program);
 
 		glDeleteShader(vertex_handle);
@@ -234,41 +234,41 @@ public:
 			//printf("\n ==>> GlslProg loadShader 00000 : %s \n", shaderPath.string().c_str());
 			if (use_preprocessor) {
 				std::set<std::filesystem::path> includedFiles;
-//printf("\n ==>> GlslProg loadShader 11111AAAAA : \n");
+				//printf("\n ==>> GlslProg loadShader 11111AAAAA : \n");
 				std::string preprocessedSource = preprocessor.parse(shader_program_format, shaderSource, shaderPath, &includedFiles); // !!!!!!!!!!!!!!!!!!!!!!
 				if (!preprocessor.mparse_successfull_m) {
 					shader_compile_successful = 0;    // ****** mod flag set failed to compile value
 					Create_Compilation_log(preprocessedSource, shaderType, shaderPath.string(), shaderSource); // ****** mod
 					return(shader_compile_successful);// ****** mod
 				}
-//printf("\n ==>> GlslProg loadShader 11111BBBBB : \n");
+				//printf("\n ==>> GlslProg loadShader 11111BBBBB : \n");
 				mShaderPreprocessorIncludedFiles.insert(mShaderPreprocessorIncludedFiles.end(), includedFiles.begin(), includedFiles.end());
-//printf("\n ==>> GlslProg loadShader 11111 : \n");
+				//printf("\n ==>> GlslProg loadShader 11111 : \n");
 				const char* cStr = preprocessedSource.c_str();
 				glShaderSource(handle, 1, reinterpret_cast<const GLchar**>(&cStr), NULL);
 			}
 			else {
-//printf("\n ==>> GlslProg loadShader 22222 : \n");
+				//printf("\n ==>> GlslProg loadShader 22222 : \n");
 				const char* cStr = shaderSource.c_str();
 				glShaderSource(handle, 1, reinterpret_cast<const GLchar**>(&cStr), NULL);
 			}
-//printf("\n ==>> GlslProg loadShader 33333 : \n");
+			//printf("\n ==>> GlslProg loadShader 33333 : \n");
 			glCompileShader(handle);
-//printf("\n ==>> GlslProg loadShader 44444 : \n");
+			//printf("\n ==>> GlslProg loadShader 44444 : \n");
 			GLint status;
 			glGetShaderiv((GLuint)handle, GL_COMPILE_STATUS, &status);
 			if (status != GL_TRUE) {
 				std::string log = getShaderLog((GLuint)handle);
 
-//printf("\n ==>> GlslProg loadShader 55555 : \n");
-				// Since the GlslProg destructor will not be called after we throw, we must delete all
-				// owned GL objects here to avoid leaking. Any other attached shaders will be cleaned up
-				// when the program is deleted
+				//printf("\n ==>> GlslProg loadShader 55555 : \n");
+								// Since the GlslProg destructor will not be called after we throw, we must delete all
+								// owned GL objects here to avoid leaking. Any other attached shaders will be cleaned up
+								// when the program is deleted
 				glDeleteShader(handle);
 				glDeleteProgram(program);
-//printf("\n ==>> GlslProg loadShader 666666 : \n");
-				// disabled throw command and enabled a failed flag to be returned to be acted upon
-				// so as not to have the application terminated.
+				//printf("\n ==>> GlslProg loadShader 666666 : \n");
+								// disabled throw command and enabled a failed flag to be returned to be acted upon
+								// so as not to have the application terminated.
 				shader_compile_successful = 0;    // ****** mod flag set failed to compile value
 				Create_Compilation_log(log, shaderType, shaderPath.string(), shaderSource); // ****** mod
 				return(shader_compile_successful);// ****** mod
@@ -318,13 +318,13 @@ public:
 		error_log = "";
 
 		switch (shaderType) {
-			case GL_VERTEX_SHADER:			typeString = "Compile error in Vertex shader: \n"; break;
-			case GL_FRAGMENT_SHADER:		typeString = "Compile error in Fragment shader: \n"; break;
-			case GL_GEOMETRY_SHADER:		typeString = "Compile error in Geometry shader: \n"; break;
-			case GL_TESS_CONTROL_SHADER:	typeString = "Compile error in Tessellation control: \n"; break;
-			case GL_TESS_EVALUATION_SHADER:	typeString = "Compile error in Tessellation evaluation: \n"; break;
-			case GL_COMPUTE_SHADER:			typeString = "Compile error in Compute shader: \n"; break;
-			default:						typeString = "Compile error UNKNOWN: \n";
+		case GL_VERTEX_SHADER:			typeString = "Compile error in Vertex shader: \n"; break;
+		case GL_FRAGMENT_SHADER:		typeString = "Compile error in Fragment shader: \n"; break;
+		case GL_GEOMETRY_SHADER:		typeString = "Compile error in Geometry shader: \n"; break;
+		case GL_TESS_CONTROL_SHADER:	typeString = "Compile error in Tessellation control: \n"; break;
+		case GL_TESS_EVALUATION_SHADER:	typeString = "Compile error in Tessellation evaluation: \n"; break;
+		case GL_COMPUTE_SHADER:			typeString = "Compile error in Compute shader: \n"; break;
+		default:						typeString = "Compile error UNKNOWN: \n";
 		}
 
 		error_log = (typeString + pathname + "\n" + shader_source + "\n" + log + "\n");
@@ -337,8 +337,8 @@ public:
 
 	// Load a vertex and a fragment shader from file
 	GLuint create_shader_program(const std::string& vertex_shader_file,
-								 const std::string& geometry_shader_file,
-								 const std::string& fragment_shader_file) {
+		const std::string& geometry_shader_file,
+		const std::string& fragment_shader_file) {
 
 		bool have_geometry_shader = false;
 
@@ -382,8 +382,8 @@ public:
 
 	// ****
 	GLuint compile_shader_program(const std::string& vertex_shader_code,
-								 const std::string& geometry_shader_code,
-								 const std::string& fragment_shader_code) {
+		const std::string& geometry_shader_code,
+		const std::string& fragment_shader_code) {
 
 		bool have_geometry_shader = false;
 
@@ -445,8 +445,8 @@ public:
 
 	void set_b1(GLuint shader_program_id, bool v, const std::string& name) {
 		GLint myLoc = glGetUniformLocation(shader_program_id, name.c_str());
-//printf("shader::set_b1 : %i : %i  : %i  : %s \n", shader_program_id, v,myLoc, name.c_str());
-		if(!v)
+		//printf("shader::set_b1 : %i : %i  : %i  : %s \n", shader_program_id, v,myLoc, name.c_str());
+		if (!v)
 			glProgramUniform1i(shader_program_id, myLoc, 0);
 		else
 			glProgramUniform1i(shader_program_id, myLoc, 1);

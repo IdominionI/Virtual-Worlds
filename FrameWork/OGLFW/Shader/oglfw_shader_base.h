@@ -8,7 +8,7 @@
 #define GLEW_STATIC
 #include <GL/glew.h>
 
-
+#include <climits> // List is needed in Linux 
 
 class oglfw_shader_base_class
 {
@@ -47,7 +47,7 @@ public:
 	bool bLoaded = false;
 	GLuint program = 0;
 
-	std::string compile_log               = "";
+	std::string compile_log = "";
 	bool        shader_compile_successful = true;
 
 	void checkProgramInfoLog();

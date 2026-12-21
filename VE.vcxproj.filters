@@ -870,40 +870,10 @@
     <ClInclude Include="thirdparty\glm-1.0.1\glm\detail\type_vec4.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialogConfig.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialog.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\dirent\dirent.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\stb\stb_image.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\ImGUI\ImGuiFileDialog\stb\stb_image_resize2.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="thirdparty\glfw\include\GLFW\glfw3native.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\stb_image\include\stb_image.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\tiny_obj_loader\include\tiny_obj_loader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\tinyply\include\tinyply.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\tinyxml\include\tinyxml2.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\vma\vk_mem_alloc.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Common\afw_definitions.h">
@@ -918,22 +888,10 @@
     <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_colors.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_attributes.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\Geometry\afw_vertex_indices.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Geometry\afw_entity_object_geometry_base.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\System\afw_file_utilities.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\System\afw_input_output.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\Window\glfw_ogl_window.h">
@@ -945,28 +903,7 @@
     <ClInclude Include="FrameWork\AFW\Window\afw_window_base.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_math_utils.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\Graphics\afw_graphics_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_rectangle.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_timer.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_psCounter.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_utils.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_file_utils.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Utils\afw_log.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Application\afw_app_base.h">
@@ -996,22 +933,10 @@
     <ClInclude Include="thirdparty\glew\include\GL\glew.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="thirdparty\glew\include\GL\glxew.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="thirdparty\glew\include\GL\wglew.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="thirdparty\glew\include\GL\eglew.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\ImGui\oglfw_imgui_glfw.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Interface\theme.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Interface\imgui_custom_definitions.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Utils\afw_logger.h">
@@ -1020,292 +945,7 @@
     <ClInclude Include="FrameWork\AFW\Application\afw_global.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\log_panel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\Tools\afw_string_tools.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\log_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\glad\include\glad\glad.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\glad\include\KHR\khrplatform.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\async.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\async_logger-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\common.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\common-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\formatter.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fwd.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\logger.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\logger-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\mdc.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\pattern_formatter.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\pattern_formatter-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\spdlog.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\spdlog-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\stopwatch.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\tweakme.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\version.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\android_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ansicolor_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ansicolor_sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\base_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\base_sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\basic_file_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\basic_file_sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\callback_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\daily_file_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\dist_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\dup_filter_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\hourly_file_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\kafka_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\mongo_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\msvc_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\null_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ostream_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\qt_sinks.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\ringbuffer_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\rotating_file_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\rotating_file_sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_color_sinks.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_color_sinks-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_sinks.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\stdout_sinks-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\syslog_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\systemd_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\tcp_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\udp_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\win_eventlog_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\wincolor_sink.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\sinks\wincolor_sink-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\bin_to_hex.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\chrono.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\compile.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\fmt.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\ostr.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\ranges.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\std.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\fmt\xchar.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\backtracer.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\backtracer-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\circular_q.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\console_globals.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\file_helper.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\file_helper-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\fmt_helper.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg_buffer.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg_buffer-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\log_msg-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\mpmc_blocking_q.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\null_mutex.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\os.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\os-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\periodic_worker.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\periodic_worker-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\registry.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\registry-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\synchronous_factory.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\tcp_client.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\tcp_client-windows.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\thread_pool.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\thread_pool-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\udp_client.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\udp_client-windows.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\details\windows_include.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\argv.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\env.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\helpers.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\spdlog\include\spdlog\cfg\helpers-inl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="thirdparty\utf8\include\utf8.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_camera_base.h">
@@ -1359,9 +999,6 @@
     <ClInclude Include="FrameWork\OGLFW\Memory\oglfw_texture.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_cube.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_plane.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -1371,46 +1008,10 @@
     <ClInclude Include="FrameWork\AFW\Tools\afw_file_tools.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_object_base.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_object_material.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_cameras.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_entities_manager.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_object_categories.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_settings.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_plane\Object\plane_object.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Application_OGLFW\oglfw_global.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_cube\Object\cube_object.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\parameter_panel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_custom.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\ImGui_utils.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\ImGui_vec_operators.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_widgets.h">
@@ -1419,61 +1020,10 @@
     <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\menus.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\global_light_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\camera_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\viewport_properties_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_light.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Graphics\afw_color.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_scene_lights.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\graph.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\links.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_editor.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_editor_parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_group.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_link.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\node_parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\NodeFW\ImNodes\Kernal\pins.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\node_editor_panel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Widgets\scene_node_editor_widget.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="FrameWork\AFW\Tools\afw_dialogs.h">
@@ -1482,316 +1032,10 @@
     <ClInclude Include="thirdparty\tinyFileDialog\tinyfiledialogs.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_extras.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Node_Editor\node_editor_import_export.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\Panels\animation_timeline_panel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\Animation\afw_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\TimeLine\timeline.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_interval.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\TimeLine\timeline_tracks.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\Interface\IconsFontAwesome4.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FrameWork\VWFW\Geometry\vwfw_point_cloud.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\GL\afw_material.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_compute_shader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_import_compute_expression_code.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_cart_to_voxel_generator.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_voxel_automata.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\DataTypes\dt_voxel_generator.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_data_storage.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Object\voxel_hcp_object.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_brush.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_editor_import_export_.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_analysis_shader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_editing_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_generator_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_generation_editor_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Shaders\hcp_voxel_editor_render.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Render\voxel_hcp_render.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\cart_to_hcp_voxel_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_automata_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_editor_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node_definitions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\hcp_voxel_interaction_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\Animation\hcp_voxel_interaction_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\Animation\hcp_voxel_translation_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\hcp_voxel_translation_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Kernal\voxel_function_import_export.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Marching\voxel_hcp_marching_data.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_basis_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_variables_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shader_variables_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shaders_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Scene\voxel_hcp_scene_objects.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Compute\voxel_compute_generation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_automata_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\cart_to_hcp_voxel_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Animation\hcp_voxel_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_basic_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\voxel_interactions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Functions\vw_voxel_exports.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\ImGUI\imgui_gradient\include\imgui_gradient\imgui_gradient.hpp">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_range_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Shader\shader_import_export.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\Animation\hex_surface_interaction_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Animation\hex_surface_automata_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_automata.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_data_storage.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_generator.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Object\DataTypes\dt_hex_surface_shader_parameters.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shader_variables_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shaders_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Scene\hex_surface_scene_objects.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Kernal\hex_surface_function_import_export.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\Animation\hex_surface_translation_animation.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\hex_surface_translation_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_automata_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_editor_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node_definitions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Shaders\hex_editor_render.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_analysis_shader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_editing_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_generator_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_parameters_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_generation_editor_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_brush.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_surface_editor_import_export_.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Functions\hex_surface_exports.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Functions\hex_surface_interactions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\hex_surface_interaction_node.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="FrameWork\AFW\Objects\afw_camera_ui_base.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Editor\Main_Window\overlay.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\imguizmo_config.h">
@@ -1810,15 +1054,6 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="thirdparty\ImGUI\ImGuizmo_quat\vgMath_config.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Scene\oglfw_reference_grid_glsl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Objects\oglfw_reference_grid.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FrameWork\OGLFW\Widgets\oglfw_parameter_widget_base.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="thirdparty\glfw\src\internal.h">
@@ -1851,61 +1086,376 @@
     <ClInclude Include="thirdparty\glfw\src\wl_platform.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_rules_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_surface_automata_results_widget.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\hcp_automata_dt.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Parser\functions.h">
+    <ClInclude Include="..\VW_vxr\deps\mesh\voxelizer\voxelizer.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Parser\parser_definitions.h">
+    <ClInclude Include="FrameWork\AFW\Interface\iconfont_new00.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_functions.h">
+    <ClInclude Include="FrameWork\AFW\Interface\IconsFontAwesome.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Parser\hcp_logic_parser.h">
+    <ClInclude Include="FrameWork\GUI\afw_tree_node.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Common\vw_application_parameters.h">
+    <ClInclude Include="thirdparty\ImGUI\ImGui-IDE\TextEditor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.h">
+    <ClInclude Include="thirdparty\ImGUI\ImAnim\im_anim.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_functions.h">
+    <ClInclude Include="thirdparty\mesh\tiny_obj_loader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Parser\hex_surface_logic_parser.h">
+    <ClInclude Include="thirdparty\minitrace\minitrace.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_rules_widget.h">
+    <ClInclude Include="thirdparty\mesh\voxelizer\voxelizer.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_surface_automata_results_widget.h">
+    <ClInclude Include="thirdparty\stb\stb_image.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_automata_dt.h">
+    <ClInclude Include="thirdparty\threading\px_sched.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h">
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.h">
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Automata\hcp_voxel_automata_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Automata\hcp_voxel_automata_rule_data_type.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Components\hcp_voxel_automata_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Components\hcp_voxel_generation_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Components\hcp_voxel_shader_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Compute\hcp_voxel_compute_generation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\DataTypes\hcp_voxel_automata_data_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\DataTypes\hcp_voxel_generator_data_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_surface_automata_results_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_surface_automata_rules_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_automata_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_cart_to_voxel_generation_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_compute_shader_generator_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_generation_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_random_generator_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_shader_code_editor_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Functions\hcp_voxel_basic_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Functions\hcp_voxel_exports.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Marching\hcp_voxel_marching_data.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Object\hcp_voxel_data_parameters.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Object\hcp_voxel_data_storage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Object\hcp_voxel_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Parser\hcp_voxel_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_HCP_Voxel\Parser\hcp_voxel_logic_parser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Automata\automata_hex_surface_import_export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Automata\hex_surface_automata_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Automata\hex_surface_automata_rule_data_type.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Components\hex_surface_automata_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Components\hex_surface_generation_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Components\hex_surface_shader_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Compute\hex_surface_compute_generation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\DataTypes\hex_surface_automata_data_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\DataTypes\hex_surface_generator_data_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_automata_results_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_automata_rules_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_automata_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_cart_to_hex_generation_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_compute_shader_generator_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_generation_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_random_generator_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_shader_code_editor_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Functions\hex_surface_basic_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Functions\hex_surface_exports.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Object\hex_surface_data_parameters.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Object\hex_surface_data_storage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Object\hex_surface_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Parser\hex_surface_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application\Module_Hex_Surface\Parser\hex_surface_logic_parser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Animation\vwfw_animation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Animation\vwfw_animation_timeline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Animation\vwfw_group_timeline_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Application\vwfw_global.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Application\vwfw_random_engine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\Shader_variables\vwfw_shader_variable_float.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\Shader_variables\vwfw_shader_variable_int.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\vwfw_shader_format.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\vwfw_shader_variable_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\vwfw_shader_variable_manager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\Shader\vwfw_shader_variables.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\vwfw_component.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Component\vwfw_generic_components.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_compute_shader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_import_compute_expression_code.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Compute\vwfw_text_display.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Core\vwfw_atttributes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Core\vwfw_data_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Core\vwfw_import_export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Editor\vwfw_glsl_editor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Editor\vwfw_log_panel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Editor\vwfw_log_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Editor\vwfw_overlay.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Geometry\vwfw_point_cloud.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\CoreDefines.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\IDGeneratorUtility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\ImTimelineLog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\ImTimelineUtility.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\ImTimelineUtilityTime.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Core\pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\dependencies\include\nameof\nameof.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineCore\ImTimeline_internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineCore\TimelineDefines.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineCore\TimelinePlayer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineCore\TimelineTimeStep.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineData\ImDataController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineData\ImDataControllerVector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineExamples\TimelineExample.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineViews\CustomNodeTest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineViews\DebugPlayerView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineViews\HorizontalNodeView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineViews\INodeView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\TimelineViews\ITimelinePlayerView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\VWFW\vwfw_section_group.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\ImTimeline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\ImTimeline\Timeline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\Widgets\global_light_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\Widgets\vwfw_camera_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\Widgets\vwfw_reference_grid_widget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_camera_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_generic_objects.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_global_light_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_mesh_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_plane_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_reference_grid.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Object\vwfw_reference_grid_glsl_object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Parser\vwfw_funtions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Parser\vwfw_parser_definitions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Scene\vwfw_scene.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Scene\vwfw_scene_editor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Scene\vwfw_scene_manager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameWork\VWFW\Tree\vwfw_tree.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -1934,52 +1484,16 @@
     <ClCompile Include="thirdparty\glm-1.0.1\glm\detail\glm.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="thirdparty\ImGUI\ImGuiFileDialog\ImGuiFileDialog.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="thirdparty\tiny_obj_loader\src\tiny_obj_loader.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="thirdparty\tinyply\src\tinyply.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="thirdparty\tinyxml\src\tinyxml2.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_colors.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_attributes.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="FrameWork\AFW\Geometry\afw_vertex_indices.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="FrameWork\AFW\Graphics\afw_graphics_node.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Utils\afw_rectangle.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Utils\afw_psCounter.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Utils\afw_utils.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Utils\afw_file_utils.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\Utils\afw_log.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="FrameWork\AFW\Events\afw_glfw_event.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="thirdparty\ImGUI\imgui_docking\backends\imgui_impl_opengl3.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="thirdparty\glad\src\glad.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="FrameWork\OGLFW\Shader\oglfw_shader_base.cpp">
@@ -1997,175 +1511,7 @@
     <ClCompile Include="FrameWork\OGLFW\Objects\oglfw_light.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FrameWork\OGLFW\Scene\oglfw_scene_lights.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VFW_main.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\graph.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\NodeFW\ImNodes\Kernal\node_group.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Editor\Main_Window\Widgets\scene_node_editor_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="thirdparty\tinyFileDialog\tinyfiledialogs.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\TimeLine\timeline.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\TimeLine\timeline_interval.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\hcp_voxel_editor_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_editing_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_generator_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_editor_parameters_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Widgets\hcp_voxel_generation_editor_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Voxel_Editor\Shaders\hcp_voxel_editor_render.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Render\voxel_hcp_render.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\cart_to_hcp_voxel_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_automata_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_editor_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\hcp_voxel_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Operators\hcp_voxel_interaction_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Node_editor\Modifiers\hcp_voxel_translation_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Kernal\voxel_function_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generation_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\cart_to_voxel_generator_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generation_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_generator_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_parameters_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shader_variables_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_shaders_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Menus\hcp_voxel_menu_functions.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\voxel_automata_functions.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FrameWork\AFW\ImGUI\ImGuiEx\imgui_range_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Object\hex_surface_object.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Render\hex_surface_render.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Compute\hex_surface_compute_generation.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\cart_to_hex_generator.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_automata_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generation_selection_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_variables_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_generator_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_parameters_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shader_variables_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Widgets\hex_shaders_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Editor\Menus\hex_surface_main_menu_functions.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Kernal\hex_surface_function_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Modifiers\hex_surface_translation.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_automata_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_editor_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\hex_surface_node.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Shaders\hex_editor_render.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_editing_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_generator_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_editor_parameters_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\Widgets\hex_surface_generation_editor_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Hex_Editor\hex_surface_editor_import_export.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Node_editor\Operators\hex_surface_interaction_node.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="FrameWork\AFW\Objects\afw_camera_ui_base.cpp">
@@ -2246,19 +1592,70 @@
     <ClCompile Include="thirdparty\glfw\src\osmesa_context.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Editor\Widgets\hcp_voxel_automata_rules_widget.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="thirdparty\ImGUI\imgui_docking\misc\cpp\imgui_stdlib.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.cpp">
+    <ClCompile Include="thirdparty\glew\src\glew.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\automata_hex_surface_import_export.cpp">
+    <ClCompile Include="thirdparty\ImGUI\ImGui-IDE\TextEditor.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\VW\Modules\Module_Hex_Surface\Automata\hex_surface_automata_functions.cpp">
+    <ClCompile Include="thirdparty\ImGUI\ImAnim\im_anim.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\ImGUI\ImAnim\im_anim_demo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\ImGUI\ImAnim\im_anim_doc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\ImGUI\ImAnim\im_anim_usecase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\mesh\tiny_obj_loader.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\minitrace\minitrace.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\vw_main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Application\Module_HCP_Voxel\Automata\automata_hcp_surface_import_export.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Application\Module_HCP_Voxel\Editor\hcp_voxel_cart_to_voxel_generation_widget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Application\Module_Hex_Surface\Automata\automata_hex_surface_import_export.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Application\Module_Hex_Surface\Editor\hex_surface_cart_to_hex_generation_widget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineCore\ImTimeline_internal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineCore\TimelinePlayer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineData\ImDataControllerVector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineExamples\TimelineExample.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineViews\DebugPlayerView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\TimelineViews\HorizontalNodeView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\ImTimeline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameWork\VWFW\ImTimeline\Timeline.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -2677,21 +2074,9 @@
     <None Include="thirdparty\glm-1.0.1\glm\detail\type_vec4_simd.inl">
       <Filter>Header Files</Filter>
     </None>
-    <None Include="thirdparty\glew\lib\Debug\iso2022\glew32sd.pdb" />
-    <None Include="thirdparty\glew\lib\Debug\iso2022\glew32d.exp" />
-    <None Include="thirdparty\glew\lib\Release\iso2022\glew32.exp" />
-    <None Include="thirdparty\glew\lib\Release\iso2022\glew32s.pdb" />
     <None Include="Bin\x64\Release\cshaders\fShader.fs" />
     <None Include="Bin\x64\Release\cshaders\vShader.vs" />
     <None Include="README.md" />
-  </ItemGroup>
-  <ItemGroup>
-    <Library Include="thirdparty\glew\lib\Debug\iso2022\glew32d.lib" />
-    <Library Include="thirdparty\glew\lib\Debug\iso2022\glew32sd.lib" />
-    <Library Include="thirdparty\glew\lib\Release\iso2022\glew32.lib" />
-    <Library Include="thirdparty\glew\lib\Release\iso2022\glew32s.lib" />
-    <Library Include="libs\Release\glew32.lib" />
-    <Library Include="libs\Release\glew32s.lib" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="Bin\x64\Release\ctextures\container.jpg">

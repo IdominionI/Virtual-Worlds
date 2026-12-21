@@ -4,7 +4,7 @@
 #include <GLFW/glfw3.h>// Must be first include statement 
 //#include <glad/glad.h>// ++++++++++++++++
 
-#include <Framework/AFW/Application/afw_global.h>
+#include <FrameWork/AFW/Application/afw_global.h>
 
 #include "afw_window_base.h"
 
@@ -14,25 +14,25 @@
 #include <FrameWork/AFW/Events/afw_glfw_window_event.h>
 
 
-#include <FrameWork/AFW/Utils/afw_Logger.h>
+#include <FrameWork/AFW/Utils/afw_logger.h>
 
 #include <iostream>
 // GFLW base window class that have funtions that is common in all GFLW windows 
 
 struct glfw_window_settings_struct {
-    int  numSamples  = 4;
-    int  redBits     = 8;
-    int  greenBits   = 8;
-    int  blueBits    = 8;
-    int  alphaBits   = 8;
-    int  depthBits   = 24;
+    int  numSamples = 4;
+    int  redBits = 8;
+    int  greenBits = 8;
+    int  blueBits = 8;
+    int  alphaBits = 8;
+    int  depthBits = 24;
     int  stencilBits = 0;
-    bool stereo      = false;
-    bool iconified   = false;
-    bool decorated   = true;
+    bool stereo = false;
+    bool iconified = false;
+    bool decorated = true;
     bool transparent = false;
-    bool visible     = true;
-    bool resizable   = true;
+    bool visible = true;
+    bool resizable = true;
     bool doubleBuffering = true;
     int  monitor = 0;
     bool multiMonitorFullScreen = false;
@@ -46,15 +46,15 @@ static void glfw_error_callback(const int error, const char* description) {
 
 
 struct gflw_event_struct_type {
-    glfw_key_event_class    *glfw_key_event   = nullptr;
-    glfw_mouse_event_class  *glfw_mouse_event = nullptr;
-    glfw_cursor_event_class *glfw_cursor_event = nullptr;
+    glfw_key_event_class* glfw_key_event = nullptr;
+    glfw_mouse_event_class* glfw_mouse_event = nullptr;
+    glfw_cursor_event_class* glfw_cursor_event = nullptr;
 };
 
-class glfw_window_base_class: public afw_window_base_class<GLFWwindow> {
+class glfw_window_base_class : public afw_window_base_class<GLFWwindow> {
 public:
-	glfw_window_base_class(){}
-    virtual ~glfw_window_base_class() { 
+    glfw_window_base_class() {}
+    virtual ~glfw_window_base_class() {
         destroy();
         delete glfw_key_event;
         delete glfw_mouse_event;
@@ -65,7 +65,7 @@ public:
     // vvvvvvvvvvv GLFW call back system vvvvvvvvvvvvvvvvvv
 
     //this initialisation must be done after window is created and window_ptr defined
-    virtual bool initialise_callbacks(){
+    virtual bool initialise_callbacks() {
         if (!window_ptr) {
             //printf("Unable to create initialise vulcan GLFW window callbacks! :: Window not defined as probably not created or deleted.");
             afw_globalc::get_current_logger()->log(LogLevel::CRITICAL, "Unable to create initialise vulcan GLFW window callbacks! :: Window not defined as probably not created or deleted.");
@@ -107,7 +107,7 @@ public:
 
     //more to go here
 
-    glfw_key_event_class   *glfw_key_event   = new glfw_key_event_class;
+    glfw_key_event_class* glfw_key_event = new glfw_key_event_class;
 
     // ---------------------- mouse call back system ----------------------
 
@@ -123,7 +123,7 @@ public:
         return(glfw_mouse_event->mouse_scroll_active);
     }
 
-    glfw_mouse_event_class *glfw_mouse_event = new glfw_mouse_event_class;
+    glfw_mouse_event_class* glfw_mouse_event = new glfw_mouse_event_class;
 
     // ---------------------- Cursor call back system -----------------------
 
@@ -136,15 +136,12 @@ public:
         //return pos;
     }
 
-    glfw_cursor_event_class *glfw_cursor_event = new glfw_cursor_event_class;
+    glfw_cursor_event_class* glfw_cursor_event = new glfw_cursor_event_class;
 
     // ---------------------- Window call back system -----------------
     bool is_window_moved() {
         return glfw_window_event->window_moved;
     }
-
-
-
 
     bool is_window_resized() {
         return glfw_window_event->window_resized;
@@ -153,8 +150,8 @@ public:
     glm::ivec2 window_resize() {
         int width, height;
         glfwGetWindowSize(window_ptr, &width, &height);
-        set_size(width,height);
-        
+        set_size(width, height);
+
         return glfw_window_event->resized_size;
         //return pos;
     }
@@ -167,7 +164,7 @@ public:
         return glfw_window_event->window_maximized;
     }
 
-    glfw_window_event_class *glfw_window_event = new glfw_window_event_class;
+    glfw_window_event_class* glfw_window_event = new glfw_window_event_class;
 
     // ^^^^^^^^^^^^^^^^ GLFW call back system ^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -196,9 +193,6 @@ public:
         destroy();
     }
 
-
-
-
     // -----------------------------------------
 
     virtual void set_key_call_backs() {
@@ -211,7 +205,7 @@ public:
     }
 
     void set_window_should_close(int value) {
-        glfwSetWindowShouldClose(window_ptr,value);
+        glfwSetWindowShouldClose(window_ptr, value);
     }
 
     // -----------------------------------------
@@ -228,10 +222,10 @@ public:
             int current_width = get_width();
             int current_height = get_height();
 
-            if (current_width > max_width) 
+            if (current_width > max_width)
                 set_window_width(max_width);
             else
-                if (current_width < min_width) 
+                if (current_width < min_width)
                     set_window_width(min_width);
 
             if (current_height > max_height)
@@ -253,13 +247,13 @@ public:
         return glfwWindowShouldClose(window_ptr);
     }
 
-    void get_frame_buffer_size(int *width,int *height) {
+    void get_frame_buffer_size(int* width, int* height) {
         //int width, height;
         //glm::vec2 w = get_window_size();
         glfwGetFramebufferSize(window_ptr, width, height);
     }
 
-    void get_window_frame_size(int* left, int* top, int* right, int* bottom){
+    void get_window_frame_size(int* left, int* top, int* right, int* bottom) {
         glfwGetWindowFrameSize(window_ptr, left, top, right, bottom);
     }
 
@@ -267,8 +261,8 @@ public:
         glfwGetWindowContentScale(window_ptr, xscale, yscale);
     }
 
-    int get_window_attrib(int attribute)  {
-        return glfwGetWindowAttrib(window_ptr,attribute);
+    int get_window_attrib(int attribute) {
+        return glfwGetWindowAttrib(window_ptr, attribute);
     }
 
     // ==========================================================
@@ -292,11 +286,11 @@ public:
     // Define GLFW common functions derived from window base class that applies to all GLFW windows
 
     // ===================================================
-    void set_window_position (glm::ivec2 m_position) override {
+    void set_window_position(glm::ivec2 m_position) override {
         glfwSetWindowPos(window_ptr, m_position.x, m_position.y);
         set_position(m_position);
     }
-    void set_window_width(int m_width) override {set_window_size(m_width, get_height());}
+    void set_window_width(int m_width) override { set_window_size(m_width, get_height()); }
 
     void set_window_height(int m_height) override { set_window_size(get_width(), m_height); }
 
@@ -305,13 +299,13 @@ public:
         set_size(m_width, m_height);
     }
 
-//    void set_window_mode(window_mode_enum m_mode) { set_mode(m_mode); }
+    //    void set_window_mode(window_mode_enum m_mode) { set_mode(m_mode); }
 
     void set_window_title(std::string m_title) override {
         glfwSetWindowTitle(window_ptr, m_title.c_str());
         set_title(m_title);
     }
-    
+
     void set_window_position(int x, int y) override {
         set_window_position(glm::ivec2{ x,y });
     }
@@ -329,24 +323,24 @@ public:
     }
 
     void set_window_opacity(int m_opacity) {
-        set_window_opacity(float(m_opacity)/max_int_opacity_value);
+        set_window_opacity(float(m_opacity) / max_int_opacity_value);
     }
 
     // --------------------------------------------------
     glm::vec2 get_window_position() override {
-        if (window_ptr == nullptr) return glm::vec2(- 1.0, -1.0);
+        if (window_ptr == nullptr) return glm::vec2(-1.0, -1.0);
 
         int x, y;
         glfwGetWindowPos(window_ptr, &x, &y);
         return glm::vec2(x, y); //NOTE: shouldn't this be (y,x) ??????
-        
+
         //return get_position();
     }
-    
+
     int get_window_width() override { return get_width(); }
-    
+
     int get_window_height() override { return get_height(); }
-    
+
     glm::vec2 get_window_size()  override {
         //int width, height;
         //glfwGetWindowSize(window_ptr, &width, &height);
@@ -355,13 +349,13 @@ public:
     }
 
     //window_mode_enum get_window_mode() { return get_mode(); }
-   
+
     std::string get_window_title() override { return get_title(); }
 
     float get_window_opacity() override { return get_opacity(); }
 
     glm::vec2 get_window_center() {
-        return { get_width()/2 ,get_height()/2 };
+        return { get_width() / 2 ,get_height() / 2 };
     }
 
     // ---------------------------------------------
@@ -384,17 +378,17 @@ public:
     }
     // ===================================================
 
-    virtual void on_resize(){}
-    virtual void on_drag(){}
+    virtual void on_resize() {}
+    virtual void on_drag() {}
 
     void pollEvents() {
         glfwPollEvents();
     }
 
     virtual void update() {
-       // coreEvents->notifyUpdate();
+        // coreEvents->notifyUpdate();
 
-        //show the window right before the first draw call.
+         //show the window right before the first draw call.
         if (bWindowNeedsShowing && window_ptr) {
             glfwShowWindow(window_ptr);
             bWindowNeedsShowing = false;
@@ -404,12 +398,16 @@ public:
         }
     }
 
+    double get_glfwtime() {
+        return glfwGetTime();
+    }
+
     bool	bEnableSetupScreen = false;
     int		window_w, window_h;		/// Physical framebuffer pixels extents
     int		current_w, current_h;		/// Extents of the window client area, which may be scaled by pixelsScreenCoordScale to map to physical framebuffer pixels.
     float   pixelScreenCoordScale = 1.0f;  /// Scale factor from virtual operating-system defined client area extents (as seen in currentW, currentH) to physical framebuffer pixel coordinates (as seen in windowW, windowH).
 
-    int		buttonInUse   = false;
+    int		buttonInUse = false;
     bool	buttonPressed = false;
 
     int 	nFramesSinceWindowResized = 0;

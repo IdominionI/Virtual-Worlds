@@ -1,8 +1,8 @@
 #pragma once
 
-#include <Framework/AFW/Application/afw_global.h> // Must be placed here above all other includes
+#include <FrameWork/AFW/Application/afw_global.h> // Must be placed here above all other includes
 
-#include <glfw/glfw3.h>
+#include <GLFW/glfw3.h>
 
 #include <cstdio>
 
@@ -104,10 +104,10 @@ enum ofKey {
 #define AFW_PRESS_REPEAT 3
 
 struct key_interaction_struct_type {
-	bool enabled        = false;
-	int  action		    = GLFW_RELEASE;
-	int	 key_code       = -1;
-	int	 modifiers      = -1;
+	bool enabled = false;
+	int  action = GLFW_RELEASE;
+	int	 key_code = -1;
+	int	 modifiers = -1;
 	int	 interaction_id = -1;
 };
 
@@ -120,67 +120,67 @@ struct key_interaction_context_struct_type {
 
 class glfw_key_event_class {
 public:
-    glfw_key_event_class() {}
-    ~glfw_key_event_class() {}
+	glfw_key_event_class() {}
+	~glfw_key_event_class() {}
 
-    // Call back functions must always be static
-    static void key_callback(GLFWwindow* window, int key, int scancode, int action, int mods) {
-        if (!window) {
-            afw_globalc::get_current_logger()->log(LogLevel::ERROR, "Unable to initialize GLFW key call back : Window not definde! ");
-            return;
-        }
+	// Call back functions must always be static
+	static void key_callback(GLFWwindow* window, int key, int scancode, int action, int mods) {
+		if (!window) {
+			afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "Unable to initialize GLFW key call back : Window not definde! ");
+			return;
+		}
 
-       // printf("hereh\n");
+		// printf("hereh\n");
 
-        event_window = window;
-        type = action;
-        key_code = key;
-        modifiers = mods;
+		event_window = window;
+		type = action;
+		key_code = key;
+		modifiers = mods;
 
-        if (action == GLFW_PRESS) {
-           // printf("GLFW_PRESS\n");
-            key_pressed  = true;
-            key_released = false;
-            key_repeat   = false;
+		if (action == GLFW_PRESS) {
+			// printf("GLFW_PRESS\n");
+			key_pressed = true;
+			key_released = false;
+			key_repeat = false;
 
-            key_code     = key;
-        }
+			key_code = key;
+		}
 
-        if (action == GLFW_RELEASE) {
-          // printf("GLFW_RELEASE\n");
-            key_pressed  = false;
-            key_released = true;
-            key_released = false;
-        }
+		if (action == GLFW_RELEASE) {
+			// printf("GLFW_RELEASE\n");
+			key_pressed = false;
+			key_released = true;
+			key_released = false;
+		}
 
-        if (action == GLFW_REPEAT) {
-           // printf("GLFW_REPEAT\n");
-            key_pressed  = true;
-            key_released = false;
-            key_repeat   = true;
-        }
-    }
+		if (action == GLFW_REPEAT) {
+			// printf("GLFW_REPEAT\n");
+			key_pressed = true;
+			key_released = false;
+			key_repeat = true;
+		}
+	}
 
 
-    // Variables to be referenced or modified within call back functions must allways be static inline
-    static inline bool key_pressed = false;
-    static inline bool key_released = false;
-    static inline bool key_repeat = false;
+	// Variables to be referenced or modified within call back functions must allways be static inline
+	static inline bool key_pressed = false;
+	static inline bool key_released = false;
+	static inline bool key_repeat = false;
 
-    static inline GLFWwindow* event_window = nullptr;
-    static inline int key_code  = KEY_INACTIVE;
-    static inline int type      = KEY_INACTIVE;
-    static inline int modifiers = KEY_INACTIVE;
+	static inline GLFWwindow* event_window = nullptr;
+	static inline int key_code = KEY_INACTIVE;
+	static inline int type = KEY_INACTIVE;
+	static inline int modifiers = KEY_INACTIVE;
 
-    void reset_key_event() {
-        GLFWwindow* event_window = nullptr;
-        key_code  = KEY_INACTIVE;
-        type      = KEY_INACTIVE;
-        modifiers = KEY_INACTIVE;
-       // key_event_type = key_event_type_enum::none;
-    }
+	void reset_key_event() {
+		GLFWwindow* event_window = nullptr;
+		key_code = KEY_INACTIVE;
+		type = KEY_INACTIVE;
+		modifiers = KEY_INACTIVE;
+		// key_event_type = key_event_type_enum::none;
+	}
 
-   // key_event_type_enum key_event_type = key_event_type_enum::none;
+	// key_event_type_enum key_event_type = key_event_type_enum::none;
 
 protected:
 

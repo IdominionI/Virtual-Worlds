@@ -7,10 +7,12 @@
 #include <iostream>
 #include <sstream>
 #include <filesystem>
+
+#include <time.h>
 //using namespace std;
 
 // Enum to represent log levels
-enum class LogLevel { DEBUG, INFO, WARNING, ERROR, CRITICAL };
+enum class LogLevel { DEBUGG, INFO, WARNING, _ERROR, CRITICAL };
 enum class log_output_enum { consul_only, file_only, console_file };
 
 class afw_Logger_class {
@@ -39,23 +41,40 @@ public:
     // Logs a message with a given log level to both consule and file
     void log(LogLevel level, const std::string& message, log_output_enum log_output = log_output_enum::console_file)
     {
-        // Get current timestamp
-        time_t now = time(0);
-        tm* timeinfo = localtime(&now);
-        char timestamp[20];
-        strftime(timestamp, sizeof(timestamp), "%Y-%m-%d %H:%M:%S", timeinfo);
-
-        // Create log entry
         std::ostringstream logEntry;
-        logEntry << "[" << timestamp << "] " << levelToString(level) << ": " << message << std::endl;
+
+        // Get current timestamp
+
+#ifdef _WIN32 
+        {
+            time_t now = time(NULL);
+            char timestamp[20];
+
+            struct tm buf;
+            localtime_s(&buf, &now);
+            strftime(timestamp, sizeof(timestamp), "%Y-%m-%d %H:%M:%S", &buf);
+
+            // Create log entry
+            logEntry << "[" << timestamp << "] " << levelToString(level) << ": " << message << std::endl;
+        }
+#else 
+        {   // Liunx Ellipse creates errors using above code and Visial Studio 2022 creates errors using this !!!!!
+            // Get current timestamp
+            time_t now = time(NULL);
+            tm* timeinfo = localtime(&now);
+
+            // Create log entry
+            logEntry << "[" << timeinfo << "] " << levelToString(level) << ": " << message << std::endl;
+        }
+#endif
 
         // Output to console
-        if(log_output == log_output_enum::consul_only || log_output == log_output_enum::console_file)
-        std::cout << logEntry.str();
+        if (log_output == log_output_enum::consul_only || log_output == log_output_enum::console_file)
+            std::cout << logEntry.str();
 
         // Output to log file
 
-        if (log_output == log_output_enum::file_only || log_output == log_output_enum::console_file){
+        if (log_output == log_output_enum::file_only || log_output == log_output_enum::console_file) {
             if (logFile.is_open()) {
                 logFile << logEntry.str();
                 logFile.flush(); // Ensure immediate write to file
@@ -72,10 +91,10 @@ private:
     std::string levelToString(LogLevel level)
     {
         switch (level) {
-        case LogLevel::DEBUG:    return "DEBUG";
+        case LogLevel::DEBUGG:    return "DEBUG";
         case LogLevel::INFO:     return "INFO";
         case LogLevel::WARNING:  return "WARNING";
-        case LogLevel::ERROR:    return "ERROR";
+        case LogLevel::_ERROR:    return "ERROR";
         case LogLevel::CRITICAL: return "CRITICAL";
         default:       return "UNKNOWN";
         }

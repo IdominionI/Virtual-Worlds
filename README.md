@@ -2,11 +2,11 @@
 
 ## Virtual Worlds
 
-This is a revised and redesigned updated version of the original Virtual Worlds prototype. 
+This is the final revised and redesigned version of the Virtual Worlds prototype into a working model.
 
-The OpenFrameWork library that formed the basis for the original prototype application is no longer used, and has been replaced with a personalised cut down version of it.
+It may not be considered as a final finished version of code in which it only needs maintenance and upgrading to the latest versions of its dependacies. Additional code can and will most likely be added to expand this application, but the underlying design and implementation of that design is final.
 
-Note : This is a work in progress. 
+Note : This is still a work in progress as supplimentary addons like compute generation and display shader code, as well as cellular automata rules are developed. Additional code to expand the application may also be developed, but the overal design and structure of the application will remain.
 
 ## Introduction
 
@@ -22,17 +22,21 @@ As there was nothing that could be found that resembles this concept and idea, i
 
 The intent is also to have this concept and idea completely open source and any derivation free of copywrite or any other retriction that could be imposed.
 
-## Update  5 August 2026 :
+## Update 21 December 2026 :
 
-The automata function has been totaly replaced with a version that utilises a much easier method of utilising a paser model structure where the user enters a limited C/C++ like code to define the conditions or rules of an celluar automata model.
+Decision was made to drop a Node based GUI system and revert to a more traditional tree node outliner GUI to create, select inspect and modify objects that make up and are displayed in a 3D scene.
+
+The animation functionality has been redesigned and totaly replaced with a new implementation that utilises a modified and debugged version of an existing ImGui animation timeline widget called ImTimeline by Nick Vanheer.
+
+The ability to create, edit and save text glsl shader files from within the application rather than using an external text editor is available. This ability is made available by using the ImGui expansion library called ImGui-IDE.
+
+ImGui is such a usefull tool.
+
 See the documentations for more detail.
-
-The Animation module may no longer work and it is decided that the complexity of having an animation feature needs revising and rewriting.
-
-It may be that this whole project needs revision and rewiting, but the intended prototyping and woking out of concepts has been completed. 
 
 ## Installation:
 
+Windows::
 This project is a Visual Studio 2022 ISO C++ 20 Standard project set up for windows.
 
 1 : Download the files within this repository to a desired directory location.
@@ -43,7 +47,16 @@ This project is a Visual Studio 2022 ISO C++ 20 Standard project set up for wind
 
 4 : In the Documentation directory are a series of pdf files that give information on this application. Open and read the pdf file with the words User Guide to get started on using the application. Other documentation will give information on the design, coding and operation and other aspects needed to understand, code and use this application.
 
-Note : This installation is not fully tested in every aspect of its design and function as yet, but does work much better and reliably than earlier versions.
+Linux ::
+This project has been tested on Linux Mint and it has been compiled without issues using the latest version of the Eclipse C++ IDE.
+One needs to have set up their Linux environment correctly before this can be compiled on Linux by following any reputable instructions on doing so. ie installing GCC, glfw, glew and the C++ IDE
+
+1 :  Download all of the source code of this project into a directory one wishes the files within this repository to a desired directory location that will be used to set up 
+
+2 : Open this directory as a C++ project and Set up the C++ IDE application parameters to include the directory structure of this project and glfw, glew pathnames for this project.
+    Make sure that the IDE is using the C++20 as its compilor version. Beyond this, what other setings need to be made depend upon the IDE being used, but Eclipse has project settings and structure that resemble Visual Studio quite well. By referencing the Visual Studio project settings, one should be able to set up an Eclipse project with not too much difficulty.
+
+3 : Compile the application and run.
 
 ## Dependencies
     These are a list of the current third party dependacies for this project
@@ -52,15 +65,11 @@ Note : This installation is not fully tested in every aspect of its design and f
     glew
     ImGui
     imgui-docking
-    ImGuiFileDialog
+    ImGui-IDE
+	ImTimeline (incuded as a framework item as it had to be modified to remove some bugs and to integrate into the application)
     glm
     stb_image
-    tiny_obj_loader
-    tinyply
-    tinyxml
-    utf8
-    glad
-    spdlog
+	tinyFileDialog
     assimp
     
 Dependency source header files to be defined where $(ProjectDir) is the project directory where the header files are located
@@ -71,25 +80,17 @@ Dependency source header files to be defined where $(ProjectDir) is the project 
     $(ProjectDir)thirdparty\glm-1.0.1
     $(ProjectDir)thirdparty\ImGUI\imgui_docking
     $(ProjectDir)thirdparty\ImGUI\imgui_docking\backends
+    $(ProjectDir)thirdparty\ImGUI\ImGui-IDE
+    $(ProjectDir)thirdparty\ImGUI\ImGuizmo_quat
     $(ProjectDir)thirdparty\stb_image\include
-    $(ProjectDir)thirdparty\tiny_obj_loader\include
-    $(ProjectDir)thirdparty\tinyply\include
-    $(ProjectDir)thirdparty\tinyxml\include
-    $(ProjectDir)thirdparty\ImGuiFileDialog
-    $(ProjectDir)thirdparty\utf8\include
-    $(ProjectDir)thirdparty\glad\include
-    $(ProjectDir)thirdparty\spdlog\include
+
 
 Dependency libs to be defined where $(ProjectDir) is the project directory where the lib files are located
 
-    $(ProjectDir)libs\Release\glfw3.lib
-    $(ProjectDir)libs\Release\glew32.lib
-    $(ProjectDir)libs\Release\spdlog.lib
     $(ProjectDir)libs\Release\assimp-vc142-mtd.lib
-    $(ProjectDir)libs\Release\imgui_gradient.lib 
     opengl32.lib
 
-Note : The existing lib files have been compiled for visual studio SDK 10.0 version using  ISO C++ 20 language standard. Thus may not work for other versions of visual  studio and C++ language standard and need to be recompiled.
+Note : The existing lib files have been compiled for visual studio SDK 10.0 version using  ISO C++20 language standard. Thus may not work for other versions of visual  studio and C++ language standard and need to be recompiled.
 
 ## Source Code
 

@@ -20,7 +20,7 @@ public:
     afw_vertices_base_class<Vertex> geometry;
     afw_vertex_indices_base_class   indices;
 
-    bool initialise() override {
+    bool initialise_geometry_data() override {
         geometry.add_vertices(mVertices);
         indices.add_indices(mElements);
 
@@ -29,7 +29,7 @@ public:
         return true;
     }
 
-    bool update_uniforms() override { 
+    bool update_geometry_uniforms() override {
         auto plane_model = glm::mat4(1.0f);
         plane_model = glm::scale(plane_model, glm::vec3(8.0f, 8.0f, 8.0f));
         plane_model = glm::translate(plane_model, glm::vec3(0.0f, 0.0f, 0.0f));
@@ -37,7 +37,7 @@ public:
 
         //shader.SetMat4("u_model", plane_model);
         shader->set_mat4(shader->get_program(), plane_model, "u_model");// +++++++++++++++    
-        return true; 
+        return true;
     }
 
     void delete_geometry() {
@@ -46,13 +46,14 @@ public:
     }
 
     void render_geometry() override {
-        update_uniforms();
+        update_geometry_uniforms();
 
         vertex_VAO.Bind();
         mTexture.Bind();
-        //printf(" render_geometry : before glDrawElements\n");
+        //printf(" render_geometry : before glDrawElements %i \n", indices.get_indices().size());
         glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(indices.get_indices().size()), GL_UNSIGNED_INT, static_cast<void*>(nullptr));
         //printf(" render_geometry : Error code :: %i \n",err);
+        //printf(" render_geometry :  after glDrawElements \n");
 
         mTexture.Unbind();
         vertex_VAO.Unbind();
@@ -94,7 +95,7 @@ private:
         load_texture_data();
     }
 
-    void  generate_buffers()  {
+    void  generate_buffers() {
         vertex_VBO.generate(); ///Generate VBO
         vertex_VAO.generate(); ///Generate VAO
         EBO.generate();        ///Generate EBO

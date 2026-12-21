@@ -1,6 +1,6 @@
 #include "oglfw_shader_base.h"
 
-#include <Framework/AFW/Application/afw_global.h>
+#include <FrameWork/AFW/Application/afw_global.h>
 
 static std::unordered_map<GLuint, int>& getShaderIds() {
 	static std::unordered_map<GLuint, int>* ids = new std::unordered_map<GLuint, int>;
@@ -33,7 +33,7 @@ static void releaseProgram(GLuint id) {
 	}
 	else {
 		//ofLogWarning("oglfw_shader_class") << "releaseProgram(): something's wrong here, releasing unknown program id " << id;
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "releaseProgram(): Releasing undefined program id ");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "releaseProgram(): Releasing undefined program id ");
 		glDeleteProgram(id);
 	}
 }
@@ -190,7 +190,7 @@ bool oglfw_shader_base_class::checkProgramLinkStatus() {
 	GLuint err = glGetError();
 	if (err != GL_NO_ERROR) {
 		//ofLogError("ofShader") << "checkProgramLinkStatus(): OpenGL generated error " << err << " trying to get the program link status, does your video card support shader programs?";
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "checkProgramLinkStatus() : OpenGL generated error " + std::to_string(err) + " trying to get the program link status, does your video card support shader programs ? ");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "checkProgramLinkStatus() : OpenGL generated error " + std::to_string(err) + " trying to get the program link status, does your video card support shader programs ? ");
 		// VW_CUSTOM - ADDED BEGIN ++++++++++++++++++
 		compile_log += "[ERROR] oglfw_shader_class :checkProgramLinkStatus(): OpenGL generated error " + std::to_string(err) + " trying to get the program link status, does your video card support shader programs?\n";
 		// VW_CUSTOM - ADDED END ++++++++++++++++++
@@ -198,13 +198,13 @@ bool oglfw_shader_base_class::checkProgramLinkStatus() {
 	}
 	if (status == GL_TRUE) {
 		//ofLogVerbose("ofShader") << "checkProgramLinkStatus(): program " << program << " linked";
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "checkProgramLinkStatus() :program " + std::to_string(program) + " linked");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "checkProgramLinkStatus() :program " + std::to_string(program) + " linked");
 
 		//compile_log += "ofShader checkProgramLinkStatus() : program " + std::to_string(program) + " linked\n";
 	}
 	else if (status == GL_FALSE) {
 		//ofLogError("ofShader") << "checkProgramLinkStatus(): program failed to link";
-		afw_globalc::get_current_logger()->log(LogLevel::ERROR, "checkProgramLinkStatus(): program failed to link");
+		afw_globalc::get_current_logger()->log(LogLevel::_ERROR, "checkProgramLinkStatus(): program failed to link");
 		// VW_CUSTOM - ADDED BEGIN ++++++++++++++++++
 		compile_log += "[ERROR] oglfw_shader_class : checkProgramLinkStatus(): program failed to link\n";
 		// VW_CUSTOM - ADDED END ++++++++++++++++++
@@ -216,15 +216,15 @@ bool oglfw_shader_base_class::checkProgramLinkStatus() {
 
 std::string oglfw_shader_base_class::nameForType(GLenum type) {
 	switch (type) {
-		case GL_VERTEX_SHADER: return "GL_VERTEX_SHADER";
-		case GL_FRAGMENT_SHADER: return "GL_FRAGMENT_SHADER";
+	case GL_VERTEX_SHADER: return "GL_VERTEX_SHADER";
+	case GL_FRAGMENT_SHADER: return "GL_FRAGMENT_SHADER";
 #ifndef TARGET_OPENGLES
-		case GL_GEOMETRY_SHADER_EXT: return "GL_GEOMETRY_SHADER_EXT";
+	case GL_GEOMETRY_SHADER_EXT: return "GL_GEOMETRY_SHADER_EXT";
 #ifdef glDispatchCompute
-		case GL_COMPUTE_SHADER: return "GL_COMPUTE_SHADER";
+	case GL_COMPUTE_SHADER: return "GL_COMPUTE_SHADER";
 #endif
 #endif
-		default: return "UNKNOWN SHADER TYPE";
+	default: return "UNKNOWN SHADER TYPE";
 	}
 }
 

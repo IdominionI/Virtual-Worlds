@@ -9,13 +9,11 @@ public:
 	afw_app_base_class() {}
 	virtual ~afw_app_base_class() {}
 
-	
 	// -----------------------------------
-
-	int         app_id   = INVALID_ID;
+	int         app_id = INVALID_ID;
 	std::string app_name = "app";
 
-
+	virtual bool init() { return false; };
 	virtual void setup() = 0;
 	virtual void run() {
 		setup();
@@ -25,7 +23,7 @@ public:
 
 	virtual void run_loop() = 0;
 
-	virtual void update(){}
+	virtual void update() {}
 	//virtual void draw(){}
 	virtual void close() = 0;
 
@@ -42,27 +40,27 @@ public:
 	virtual void mouseDragged(int x, int y, int button) {}
 
 	/// \brief Called on the active window when a mouse button is pressed
-	virtual void mousePressed(int x, int y, int button){}
+	virtual void mousePressed(int x, int y, int button) {}
 
 	/// \brief Called on the active window when a mouse button is released
 	virtual void mouseReleased(int x, int y, int button) {}
 
 	/// \brief Called on the active window when the mouse wheel is scrolled
-	virtual void mouseScrolled(int x, int y, float scrollX, float scrollY){}
+	virtual void mouseScrolled(int x, int y, float scrollX, float scrollY) {}
 
 	/// \brief Called on the active window when the mouse cursor enters the
 	/// window area
 	///
 	/// Note that the mouse coordinates are the last known x/y before the
 	/// event occurred, i.e. from the previous frame
-	virtual void mouseEntered(int x, int y){}
+	virtual void mouseEntered(int x, int y) {}
 
 	/// \brief Called on the active window when the mouse cursor leaves the
 	/// window area
 	///
 	/// Note that the mouse coordinates are the last known x/y before the
 	/// event occurred, i.e. from the previous frame
-	virtual void mouseExited(int x, int y){}
+	virtual void mouseExited(int x, int y) {}
 
 	//virtual void dragEvent(ofDragInfo dragInfo){}
 	//virtual void gotMessage(ofMessage msg){}

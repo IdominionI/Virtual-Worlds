@@ -393,7 +393,7 @@ static inline int clamp(int v, int mn, int mx)
 inline ImU32 addLightEffect(ImU32 color, float light)
 {         
     float l = ((light<.6f) ? .6f : light) * .8f;  
-    float lc = light * 80.0f;                    // ambient component 
+    float lc = light * 80.0f;    // ambient component 
     return   clamp(ImU32((( color      & 0xff)*l + lc)),0,255)        |
             (clamp(ImU32((((color>>8)  & 0xff)*l + lc)),0,255) <<  8) |
             (clamp(ImU32((((color>>16) & 0xff)*l + lc)),0,255) << 16) |
@@ -625,7 +625,7 @@ bool imguiGizmo::drawFunc(const char* label, float size)
                 uv[h] = normalizeToControlSize(coord.x,coord.y);
                 const float drawSize = sphereRadius * solidResizeFactor;
                 col[h] = addLightEffect(sphereColors[*itTess], (-drawSize*.5f + (coord.z*coord.z) / (drawSize*drawSize))); 
-                //col[h] = colorLightedY(sphereCol[i++], (-sizeSphereRadius.5f + (coord.z*coord.z) / (sizeSphereRadius*sizeSphereRadius)), coord.z); 
+//col[h] = colorLightedY(sphereCol[i++], (-sizeSphereRadius.5f + (coord.z*coord.z) / (sizeSphereRadius*sizeSphereRadius)), coord.z); 
             }
             addTriangle();
         }
@@ -691,11 +691,11 @@ bool imguiGizmo::drawFunc(const char* label, float size)
 #endif
                     for(int h=0; h<3; h++) {
                         vec3 coord(*itVtx++ * resizeAxes); //  reduction
-                    // reposition starting point...
+    // reposition starting point...
                         if(!skipCone && coord.x >  0)                          coord.x = -arrowStartingPoint; 
                         if((skipCone && coord.x <= 0) || 
                            (!showFullAxes && (coord.x < arrowStartingPoint)) ) coord.x =  arrowStartingPoint;
-                    //transform
+    //transform
                         coord = _q * fastRotate(arrowAxis, coord);
                         uv[h] = normalizeToControlSize(coord.x,coord.y);
 #ifdef imguiGizmo_INTERPOLATE_NORMALS

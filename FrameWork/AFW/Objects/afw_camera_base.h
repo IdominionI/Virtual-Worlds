@@ -94,8 +94,8 @@ struct camera_attributes_struct_type {
     float roll = 0.0f;
 
     ///Movement and Rotation Speed
-    float movement_rate            = .01f;
-    float rotation_speed     = 1.0f;
+    float movement_rate = .01f;
+    float rotation_speed = 1.0f;
     float mouse_scroll_sensitivity = 1.0f;
 
     void set_camera_type(camera_type_enum mtype) { camera_type = mtype; }
@@ -109,7 +109,7 @@ struct camera_attributes_struct_type {
     void set_movement_rate(float mr) { movement_rate = mr; }
     void set_rotation_rate(float rr) { rotation_speed = rr; }
     void set_mouse_scroll_sensitivity(float ss) { mouse_scroll_sensitivity = ss; }
-   
+
     void set_aspect_ratio(float ar) { aspect_ratio = ar; }
     void set_aspect_ratio(float width, float height) {
         aspect_ratio = width / height;
@@ -142,8 +142,8 @@ public:
 
     ~afw_camera_base_class() {}
 
-    bool display_active   = false;
-	bool display_overlay  = false;
+    bool display_active = false;
+    bool display_overlay = false;
     bool view_port_active = false; // If false the whole window is the viewport otherwise use a defined view port
 
     view_port_struct_type view_port;
@@ -154,8 +154,8 @@ public:
         camera_movement_type = camera_movement_type_enum::FREE_ROAM;
 
         near_clipping_plane = 0.1f;
-        far_clipping_plane  = 1000.0f;
-        aspect_ratio_width  = 800.0f;
+        far_clipping_plane = 1000.0f;
+        aspect_ratio_width = 800.0f;
         aspect_ratio_height = 600.0f;
 
         fov = 45.0f;
@@ -275,7 +275,7 @@ public:
         //glm::lookAt(position, location, get_forward_dir());
     }
     void look_at(float x, float y, float z) {
-        look_at({x,y,z});
+        look_at({ x,y,z });
     }
 
     bool is_orthographic() {
@@ -292,5 +292,3 @@ public:
     glm::quat lastPressOrientation{ 0.0,0.0,0.0,0.0 };
     glm::vec2 lastPressMouse = { 0.0f,0.0f };
 };
-
-

@@ -78,8 +78,8 @@ public:
 	std::vector<std::vector<size_t>> faces;    // index of vertex data points that make up a geometry face :: May need to change from size_t to uint32_t or uint64_t
 
 	//size_t get_number_of_vertices() { return vertices.size(); }
-	size_t get_number_of_edges()	{ return edges.size(); }
-	size_t get_number_of_faces()	{ return faces.size(); }
+	size_t get_number_of_edges() { return edges.size(); }
+	size_t get_number_of_faces() { return faces.size(); }
 
 	// -------------------------------------
 	// Add geometry data
@@ -144,8 +144,7 @@ public:
 
 	bool delete_geometry_vertex(size_t vertex_index) {
 		//if (vertex_index >= vertices.size() ) return false;     // for some reason compilor comes up with identifier not found 
-		//if (vertex_index >= vertices<VT>.size() ) return false; //  even though vertices is a public vector
-		if (vertex_index >= get_number_of_vertices<VT>()) return false;
+		if (vertex_index >= afw_vertices_base_class<VT>::get_number_of_vertices()) return false;
 
 		//vertices.erase(vertices.begin() + vertex_index);
 		remove_vertex<VT>(vertex_index);

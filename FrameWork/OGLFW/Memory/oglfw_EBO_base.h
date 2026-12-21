@@ -1,16 +1,16 @@
 #pragma once
 
 //#define GLEW_STATIC
-//#include <GL/glew.h>
+#include <GL/glew.h>
 //#define GLFW_INCLUDE_NONE
 //#include <GLFW/glfw3.h>
 
 #include <vector>
 
-/* 
+/*
     Define vertx indices data buffer object
 
-   This is a version of VBO 
+   This is a version of VBO
    may not be needed as target GL_ELEMENT_ARRAY_BUFFER
    can be defined for a oglfw_VBO_class object
 */
@@ -49,7 +49,7 @@ public:
     //GLuint get_target() { return GL_ELEMENT_ARRAY_BUFFER; }
     GLuint get_id() { return mID; }
 
-//private:
+    //private:
     GLuint mID = 0;
     //GLenum target = GL_ELEMENT_ARRAY_BUFFER;
 };

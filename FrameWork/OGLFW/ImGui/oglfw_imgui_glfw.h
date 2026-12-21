@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
 
-#include <Framework/AFW/Application/afw_global.h> // Must be placed here above all other includes
+#include <FrameWork/AFW/Application/afw_global.h> // Must be placed here above all other includes
 
 #include "imgui.h"
 #include "backends/imgui_impl_glfw.h"
@@ -26,11 +26,11 @@ public:
     int  open_gl_version_minor = 5;
     bool ImGui_docking = true;
 
-    
+
 
     bool ImGui_init(GLFWwindow* GFLW_window) {
         if (GFLW_window == NULL) {
-            afw_globalc::get_current_logger()->log(LogLevel::CRITICAL, "Unable to initialize ImGui : Window not definde! ");
+            afw_globalc::get_current_logger()->log(LogLevel::CRITICAL, "Unable to initialize ImGui : Window not defind! ");
             return false;
         }
         //std::cout << "GFLW_window != NULL : ImGui context defined" << std::endl;
@@ -126,7 +126,7 @@ public:
 
     }
 
-    void ImGui_post_render(glfw_openGL_window_class *window) {
+    void ImGui_post_render(glfw_openGL_window_class* window) {
         // Rendering
         //ImGui::Render();
 
